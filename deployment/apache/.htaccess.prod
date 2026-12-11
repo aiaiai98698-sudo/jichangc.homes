@@ -1,0 +1,56 @@
+# 查机场 ChaJichang — Apache 正式生产候选配置 (需用户明确授权上线后启用)
+
+DirectoryIndex index.html
+Options -Indexes
+ErrorDocument 404 /404.html
+
+<IfModule mod_headers.c>
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
+
+<If "%{REQUEST_URI} =~ m#^/(404\.html|search(/index\.html)?)$#">
+  <IfModule mod_headers.c>
+    Header always set X-Robots-Tag "noindex, nofollow"
+  </IfModule>
+</If>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # 强制 HTTPS 与规范域名 jichangc.homes
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} !^jichangc\.homes$ [NC]
+  RewriteRule ^ https://jichangc.homes%{REQUEST_URI} [R=301,L]
+
+  # /brands/ 重定向至规范品牌档案页 /archive/
+  RewriteRule ^brands/?$ /archive/ [R=301,L]
+
+  # cleanUrls 映射（严禁未知路径统一重写首页返回 200）
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.+?)/?$ $1.html [L]
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/javascript application/json image/svg+xml
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType application/xml "access plus 0 seconds"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+</IfModule>
+
+<IfModule mod_mime.c>
+  AddType image/svg+xml .svg
+  AddType application/wasm .wasm
+  AddType application/octet-stream .pf_meta .pf_fragment .pf_index
+</IfModule>

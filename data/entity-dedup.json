@@ -1,0 +1,138 @@
+[
+  {
+    "shortDramaId": "sd-chatgpt",
+    "name": "ChatGPT",
+    "reusedPrimaryId": "ai-chatgpt",
+    "sourceLibrary": "ai-tools",
+    "canonicalUrl": "/ai/",
+    "rule": "同实体复用主ID及规范URL，短剧专题作为垂直角色关系链接"
+  },
+  {
+    "shortDramaId": "sd-claude",
+    "name": "Claude",
+    "reusedPrimaryId": "ai-claude",
+    "sourceLibrary": "ai-tools",
+    "canonicalUrl": "/ai/",
+    "rule": "同实体复用主ID及规范URL，短剧专题作为垂直角色关系链接"
+  },
+  {
+    "shortDramaId": "sd-gemini",
+    "name": "Gemini",
+    "reusedPrimaryId": "ai-gemini",
+    "sourceLibrary": "ai-tools",
+    "canonicalUrl": "/ai/",
+    "rule": "同实体复用主ID及规范URL，短剧专题作为垂直角色关系链接"
+  },
+  {
+    "shortDramaId": "sd-deepseek",
+    "name": "DeepSeek",
+    "reusedPrimaryId": "ai-deepseek",
+    "sourceLibrary": "ai-tools",
+    "canonicalUrl": "/ai/",
+    "rule": "同实体复用主ID及规范URL，短剧专题作为垂直角色关系链接"
+  },
+  {
+    "shortDramaId": "sd-kimi",
+    "name": "Kimi",
+    "reusedPrimaryId": "ai-kimi",
+    "sourceLibrary": "ai-tools",
+    "canonicalUrl": "/ai/",
+    "rule": "同实体复用主ID及规范URL，短剧专题作为垂直角色关系链接"
+  },
+  {
+    "shortDramaId": "sd-doubao",
+    "name": "豆包",
+    "reusedPrimaryId": "ai-doubao",
+    "sourceLibrary": "ai-tools",
+    "canonicalUrl": "/ai/",
+    "rule": "同实体复用主ID及规范URL，短剧专题作为垂直角色关系链接"
+  },
+  {
+    "shortDramaId": "sd-midjourney",
+    "name": "Midjourney",
+    "reusedPrimaryId": "ai-midjourney",
+    "sourceLibrary": "ai-tools",
+    "canonicalUrl": "/ai/",
+    "rule": "同实体复用主ID及规范URL，短剧专题作为垂直角色关系链接"
+  },
+  {
+    "shortDramaId": "sd-chatgpt-image",
+    "name": "ChatGPT Image",
+    "reusedPrimaryId": "ai-chatgpt-image",
+    "sourceLibrary": "ai-tools",
+    "canonicalUrl": "/ai/",
+    "rule": "同实体复用主ID及规范URL，短剧专题作为垂直角色关系链接"
+  },
+  {
+    "shortDramaId": "sd-firefly",
+    "name": "Adobe Firefly",
+    "reusedPrimaryId": "ai-adobe-firefly",
+    "sourceLibrary": "ai-tools",
+    "canonicalUrl": "/ai/",
+    "rule": "同实体复用主ID及规范URL，短剧专题作为垂直角色关系链接"
+  },
+  {
+    "shortDramaId": "sd-canva",
+    "name": "Canva",
+    "reusedPrimaryId": "ai-canva-ai",
+    "sourceLibrary": "ai-tools",
+    "canonicalUrl": "/ai/",
+    "rule": "同实体复用主ID及规范URL，短剧专题作为垂直角色关系链接"
+  },
+  {
+    "shortDramaId": "sd-flux",
+    "name": "FLUX",
+    "reusedPrimaryId": "ai-flux",
+    "sourceLibrary": "ai-tools",
+    "canonicalUrl": "/ai/",
+    "rule": "同实体复用主ID及规范URL，短剧专题作为垂直角色关系链接"
+  },
+  {
+    "shortDramaId": "sd-kling",
+    "name": "可灵AI Kling",
+    "reusedPrimaryId": "ai-kling-ai",
+    "sourceLibrary": "ai-tools",
+    "canonicalUrl": "/ai/",
+    "rule": "同实体复用主ID及规范URL，短剧专题作为垂直角色关系链接"
+  },
+  {
+    "shortDramaId": "sd-runway",
+    "name": "Runway",
+    "reusedPrimaryId": "ai-runway",
+    "sourceLibrary": "ai-tools",
+    "canonicalUrl": "/ai/",
+    "rule": "同实体复用主ID及规范URL，短剧专题作为垂直角色关系链接"
+  },
+  {
+    "shortDramaId": "sd-elevenlabs",
+    "name": "ElevenLabs",
+    "reusedPrimaryId": "ai-elevenlabs",
+    "sourceLibrary": "ai-tools",
+    "canonicalUrl": "/ai/",
+    "rule": "同实体复用主ID及规范URL，短剧专题作为垂直角色关系链接"
+  },
+  {
+    "shortDramaId": "sd-suno",
+    "name": "Suno",
+    "reusedPrimaryId": "ai-suno",
+    "sourceLibrary": "ai-tools",
+    "canonicalUrl": "/ai/",
+    "rule": "同实体复用主ID及规范URL，短剧专题作为垂直角色关系链接"
+  },
+  {
+    "shortDramaId": "sd-udio",
+    "name": "Udio",
+    "reusedPrimaryId": "ai-udio",
+    "sourceLibrary": "ai-tools",
+    "canonicalUrl": "/ai/",
+    "rule": "同实体复用主ID及规范URL，短剧专题作为垂直角色关系链接"
+  },
+  {
+    "shortDramaId": "sd-audacity",
+    "name": "Audacity",
+    "reusedPrimaryId": "audacity",
+    "sourceLibrary": "free-resources",
+    "canonicalUrl": "/resources/",
+    "rule": "同实体复用主ID及规范URL，短剧专题作为垂直角色关系链接"
+  }
+]

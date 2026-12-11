@@ -1,0 +1,555 @@
+[
+  {
+    "snapshotId": "snap-guangsuyun-v22",
+    "entityId": "guangsuyun",
+    "brandName": "光速云",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 7,
+    "promoCode": "AMM",
+    "routes": [
+      "IEPL",
+      "IPLC"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "thirdPartySubStatus": "reported",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-twilight-v22",
+    "entityId": "twilight",
+    "brandName": "暮光加速",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 9,
+    "promoCode": "muguang5555",
+    "routes": [
+      "BGP"
+    ],
+    "protocols": [],
+    "thirdPartySubStatus": "unknown",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-flycat-v22",
+    "entityId": "flycat",
+    "brandName": "飞猫云",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 7,
+    "promoCode": "flycat888",
+    "routes": [],
+    "protocols": [],
+    "thirdPartySubStatus": "reported",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-breezenet-v22",
+    "entityId": "breezenet",
+    "brandName": "微风网络",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 6,
+    "promoCode": "flat888",
+    "routes": [
+      "IEPL"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "thirdPartySubStatus": "unknown",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-dalaoyun-v22",
+    "entityId": "dalaoyun",
+    "brandName": "大佬云",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 1,
+    "promoCode": "dly888",
+    "routes": [
+      "IEPL"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "thirdPartySubStatus": "reported",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-xingdaomeng-v22",
+    "entityId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 9,
+    "promoCode": "nmw888",
+    "routes": [
+      "IEPL"
+    ],
+    "protocols": [],
+    "thirdPartySubStatus": "reported",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-jilianyun-v22",
+    "entityId": "jilianyun",
+    "brandName": "极连云",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 1,
+    "promoCode": "ji8888",
+    "routes": [
+      "IEPL"
+    ],
+    "protocols": [],
+    "thirdPartySubStatus": "unknown",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-speedworld-v22",
+    "entityId": "speedworld",
+    "brandName": "速界",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 1,
+    "promoCode": "sss1111",
+    "routes": [
+      "IEPL"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "thirdPartySubStatus": "reported",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-invisible-v22",
+    "entityId": "invisible",
+    "brandName": "隐形人",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 9,
+    "promoCode": "yxr888 / moon80",
+    "routes": [
+      "IPLC",
+      "直连"
+    ],
+    "protocols": [],
+    "thirdPartySubStatus": "unknown",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-u1s1-v22",
+    "entityId": "u1s1",
+    "brandName": "U1S1",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 5,
+    "promoCode": "akaka",
+    "routes": [
+      "IPLC"
+    ],
+    "protocols": [],
+    "thirdPartySubStatus": "unknown",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-weitu-v22",
+    "entityId": "weitu",
+    "brandName": "唯兔云",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 10,
+    "promoCode": "weitu666",
+    "routes": [
+      "IPLC"
+    ],
+    "protocols": [
+      "Trojan"
+    ],
+    "thirdPartySubStatus": "unknown",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-guangnianti-v22",
+    "entityId": "guangnianti",
+    "brandName": "光年梯",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 1,
+    "promoCode": "gnt6666",
+    "routes": [
+      "IEPL"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "thirdPartySubStatus": "reported",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-kuaili-v22",
+    "entityId": "kuaili",
+    "brandName": "快狸",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 6,
+    "promoCode": "kl888 / kuaili101",
+    "routes": [],
+    "protocols": [
+      "VLESS"
+    ],
+    "thirdPartySubStatus": "conditional",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-ermaoyun-v22",
+    "entityId": "ermaoyun",
+    "brandName": "二猫云",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 6,
+    "promoCode": "ermao5555",
+    "routes": [
+      "IEPL"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "thirdPartySubStatus": "reported",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-roxi-v22",
+    "entityId": "roxi",
+    "brandName": "Roxi",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 6,
+    "promoCode": "leon",
+    "routes": [
+      "IEPL"
+    ],
+    "protocols": [],
+    "thirdPartySubStatus": "reported",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-xiaoming-cloud-v22",
+    "entityId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 5,
+    "promoCode": "xm688",
+    "routes": [],
+    "protocols": [
+      "VLESS"
+    ],
+    "thirdPartySubStatus": "reported",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-worryfree-v22",
+    "entityId": "worryfree",
+    "brandName": "无忧链接",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 7,
+    "promoCode": "wuyou666",
+    "routes": [
+      "直连"
+    ],
+    "protocols": [],
+    "thirdPartySubStatus": "reported",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-firefly-v22",
+    "entityId": "firefly",
+    "brandName": "Firefly",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 26,
+    "promoCode": "firefly",
+    "routes": [
+      "IPLC"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "thirdPartySubStatus": "unknown",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-yuzoucloud-v22",
+    "entityId": "yuzoucloud",
+    "brandName": "宇宙云",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-08-09",
+    "planCount": 1,
+    "promoCode": "YUZHOU553",
+    "routes": [],
+    "protocols": [
+      "VLESS"
+    ],
+    "thirdPartySubStatus": "unknown",
+    "status": "historical"
+  },
+  {
+    "snapshotId": "snap-civetnet-v22",
+    "entityId": "civetnet",
+    "brandName": "灵猫网络",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 6,
+    "promoCode": "lmao888 / lingmao",
+    "routes": [],
+    "protocols": [],
+    "thirdPartySubStatus": "unknown",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-yifanyun-v22",
+    "entityId": "yifanyun",
+    "brandName": "一翻云",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 8,
+    "promoCode": "1FLYYUN",
+    "routes": [
+      "IEPL"
+    ],
+    "protocols": [
+      "VLESS",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "thirdPartySubStatus": "unknown",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-sogoyun-v22",
+    "entityId": "sogoyun",
+    "brandName": "SOGO云",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 9,
+    "promoCode": "SOGO10000 / sss777",
+    "routes": [
+      "IEPL",
+      "BGP"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "thirdPartySubStatus": "unknown",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-kexinyun-v22",
+    "entityId": "kexinyun",
+    "brandName": "可信云",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 1,
+    "promoCode": "kkk333",
+    "routes": [
+      "IEPL"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "thirdPartySubStatus": "unknown",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-flashleap-v22",
+    "entityId": "flashleap",
+    "brandName": "闪跃",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 5,
+    "promoCode": "shanyue",
+    "routes": [
+      "IPLC"
+    ],
+    "protocols": [],
+    "thirdPartySubStatus": "unknown",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-globalcloud-v22",
+    "entityId": "globalcloud",
+    "brandName": "全球云",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 9,
+    "promoCode": "qq88 / qqy7777",
+    "routes": [
+      "IEPL",
+      "IPLC",
+      "BGP",
+      "中转"
+    ],
+    "protocols": [
+      "Trojan",
+      "Shadowsocks"
+    ],
+    "thirdPartySubStatus": "unknown",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-shandianshu-v22",
+    "entityId": "shandianshu",
+    "brandName": "闪电鼠",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 1,
+    "promoCode": "sd88",
+    "routes": [
+      "IEPL"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "thirdPartySubStatus": "unknown",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-yunjiexian-v22",
+    "entityId": "yunjiexian",
+    "brandName": "云界线",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 1,
+    "promoCode": "yjx888",
+    "routes": [
+      "IEPL"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "thirdPartySubStatus": "unknown",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-liulianyun-v22",
+    "entityId": "liulianyun",
+    "brandName": "榴莲云",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 1,
+    "promoCode": "ll88",
+    "routes": [
+      "IEPL"
+    ],
+    "protocols": [],
+    "thirdPartySubStatus": "reported",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-shenxing-v22",
+    "entityId": "shenxing",
+    "brandName": "神行加速",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 1,
+    "promoCode": "xs0077",
+    "routes": [
+      "IEPL"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "thirdPartySubStatus": "unknown",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-huanqiuti-v22",
+    "entityId": "huanqiuti",
+    "brandName": "环球梯",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 1,
+    "promoCode": "HQ66",
+    "routes": [
+      "IEPL"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "thirdPartySubStatus": "unknown",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-tiziyun-v22",
+    "entityId": "tiziyun",
+    "brandName": "梯子云",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-12-09",
+    "planCount": 1,
+    "promoCode": "tiziyun",
+    "routes": [
+      "IEPL"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "thirdPartySubStatus": "reported",
+    "status": "pending"
+  },
+  {
+    "snapshotId": "snap-lingdongcloud-v22",
+    "entityId": "lingdongcloud",
+    "brandName": "灵动云",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-08-09",
+    "planCount": 29,
+    "promoCode": null,
+    "routes": [
+      "IEPL"
+    ],
+    "protocols": [
+      "VLESS",
+      "Trojan"
+    ],
+    "thirdPartySubStatus": "unknown",
+    "status": "historical"
+  },
+  {
+    "snapshotId": "snap-wavenet-v22",
+    "entityId": "wavenet",
+    "brandName": "浪网",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-08-09",
+    "planCount": 29,
+    "promoCode": null,
+    "routes": [
+      "IEPL"
+    ],
+    "protocols": [],
+    "thirdPartySubStatus": "unknown",
+    "status": "historical"
+  },
+  {
+    "snapshotId": "snap-edgenova-v22",
+    "entityId": "edgenova",
+    "brandName": "边缘节点",
+    "version": "V2.2-2026-12-11",
+    "observedAt": "2026-08-09",
+    "planCount": 18,
+    "promoCode": "TH888",
+    "routes": [
+      "IPLC",
+      "直连"
+    ],
+    "protocols": [],
+    "thirdPartySubStatus": "unknown",
+    "status": "historical"
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "conflictId": "conf-guangsuyun-plans",
+    "entityId": "guangsuyun",
+    "brandName": "光速云",
+    "topic": "套餐档数与证据批次差异",
+    "detail": "《主推光速云品牌信息.txt》列出4档代表套餐（147元/99元/25元/680元），《V2.2》及V31.0列出7档完整套餐（含流光版34元、量子版68元、无界版138元）；另存在2026-08-11 54节点SS测速、2026-08-19 62节点三网SS及70节点VLESS解锁测速、2026-10-19非晚高峰文字记录四组时间与口径不同证据。",
+    "resolution": "采用7档完整套餐入库，首页固定4档；四组性能证据按批次独立分层展示。"
+  },
+  {
+    "conflictId": "conf-kuaili-url-sub",
+    "entityId": "kuaili",
+    "brandName": "快狸",
+    "topic": "重复HTTPS链接及订阅限制",
+    "detail": "原文存在重复 `https://https://` 链接，已规范保留修正地址 `https://work.kuailicloud.cc/#/?code=AiqyM8oG` ；第三方订阅仅限一次性套餐；年付30GB重置周期未提供。",
+    "resolution": "对外入口使用修正地址，原始冲突保留溯源；兼容性标为conditional。"
+  },
+  {
+    "conflictId": "conf-breezenet-prices",
+    "entityId": "breezenet",
+    "brandName": "微风网络",
+    "topic": "新旧价格摘要差异",
+    "detail": "详细价格表137元/年(100GB/月)、27元/月(200GB)优先于旧摘要。",
+    "resolution": "以详细价表为当前归档值，旧摘要作为历史参考。"
+  },
+  {
+    "conflictId": "conf-invisible-plans",
+    "entityId": "invisible",
+    "brandName": "隐形人",
+    "topic": "月付流量与优惠码候选",
+    "detail": "详细月付24元144GB优先于旧100GB记录；存在两个优惠码候选。",
+    "resolution": "采用24元144GB为主档，两码均在事实库保留。"
+  },
+  {
+    "conflictId": "conf-weitu-limited",
+    "entityId": "weitu",
+    "brandName": "唯兔云",
+    "topic": "节假日限量套餐在售状态",
+    "detail": "14.9元、79.90元属节假日限量款，不能视为长期稳定在售。",
+    "resolution": "标注limited_unverified状态。"
+  },
+  {
+    "conflictId": "conf-xiaoming-traffic",
+    "entityId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "topic": "365天总流量与月流量混淆风险",
+    "detail": "365天600GB与2000GB为全年一次性总量，不是每月重置流量。",
+    "resolution": "单位强制标注365天总流量，按总额计算名义每GB成本。"
+  },
+  {
+    "conflictId": "conf-u1s1-legacy",
+    "entityId": "u1s1",
+    "brandName": "U1S1",
+    "topic": "旧1000GB一次性档缺失对应表",
+    "detail": "旧1000GB一次性档在详细价格表中无对应行。",
+    "resolution": "不作为现行在售展示，仅留存历史备注。"
+  },
+  {
+    "conflictId": "conf-worryfree-sub-img",
+    "entityId": "worryfree",
+    "brandName": "无忧链接",
+    "topic": "客户端兼容冲突与未入manifest截图",
+    "detail": "第三方订阅旧汇总与专属客户端正文存在冲突；另有2026-07-18两张Vless截图不在2026-08-11 manifest中。",
+    "resolution": "兼容性标为conflict/unknown；07-18截图独立批次展示。"
+  },
+  {
+    "conflictId": "conf-firefly-cycle",
+    "entityId": "firefly",
+    "brandName": "Firefly",
+    "topic": "年付实际付款与按月描述冲突",
+    "detail": "原括号“按月购买”与96元年付详细表冲突，且含多周期历史价。",
+    "resolution": "以96元/年实际年付口径入库，多周期留存历史对比。"
+  },
+  {
+    "conflictId": "conf-civetnet-price",
+    "entityId": "civetnet",
+    "brandName": "灵猫网络",
+    "topic": "旧19元与详细25元150GB差异",
+    "detail": "旧摘要19元与详细价格表25元150GB不一致。",
+    "resolution": "以详细价表25元为准，19元记为历史摘要。"
+  },
+  {
+    "conflictId": "conf-lowbudget-annual",
+    "entityId": "low-budget-group",
+    "brandName": "大佬云等7家低价年付品牌",
+    "topic": "仅有折算月价缺少实际年付总额",
+    "detail": "大佬云、闪电鼠、云界线、榴莲云、环球梯、神行加速、梯子云仅给出年付折合约5.6–14元/月。",
+    "resolution": "严禁反推年付实际总价，annualMonthlyEquivalentOnlyCny独立存储。"
+  },
+  {
+    "conflictId": "conf-kexinyun-date",
+    "entityId": "kexinyun",
+    "brandName": "可信云",
+    "topic": "测速图底部完整日期未显示",
+    "detail": "speedtest-manifest标注15:32:35可见但完整日历日期需复核，按批次暂记2026-08-11。",
+    "resolution": "保留date-inferred-from-batch-time-visible-in-image与review-required标记。"
+  },
+  {
+    "conflictId": "conf-lingdong-wavenet-null",
+    "entityId": "lingdongcloud",
+    "brandName": "灵动云 / 浪网 / 宇宙云 / 边缘节点",
+    "topic": "历史档案状态与缺失流量单元格",
+    "detail": "4家品牌均为2026-08-09历史档案，其中灵动云至尊定制620元及浪网入门30元等行缺失流量数值。",
+    "resolution": "缺失流量严格设为null，不进入现行价格榜。"
+  },
+  {
+    "conflictId": "conf-roxi-meta",
+    "entityId": "roxi",
+    "brandName": "Roxi",
+    "topic": "开头入口与末尾缺失表并存",
+    "detail": "正文开头已提供roxi123.us/leon与2026运营记载，末尾缺失列表仍记未获取；年付原价与折扣不可推算。",
+    "resolution": "保留两处记录，不推算未明示折扣原价。"
+  }
+]

@@ -1,0 +1,866 @@
+[
+  {
+    "toolId": "ai-chatgpt",
+    "rawCode": "AI-001",
+    "order": 1,
+    "name": "ChatGPT",
+    "category": "对话助手",
+    "provider": "OpenAI",
+    "officialUrl": "https://chatgpt.com/",
+    "status": "verified_docs",
+    "statusNote": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://chatgpt.com/pricing/",
+      "https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories"
+    ],
+    "answerFirst": "ChatGPT：通用对话、写作、文件分析及多模态任务平台；实际功能依套餐、模型和入口而异。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "订阅权益不等于API余额；地区、年龄、账号、组织策略均可能限制功能。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-chatgpt",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-claude",
+    "rawCode": "AI-002",
+    "order": 2,
+    "name": "Claude",
+    "category": "对话助手",
+    "provider": "Anthropic",
+    "officialUrl": "https://claude.ai/",
+    "status": "verified_docs",
+    "statusNote": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://www.anthropic.com/legal/supported-regions"
+    ],
+    "answerFirst": "Claude：面向文本推理、文档理解、写作和知识工作的助手，与Claude Code及API分别管理。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "支持地区及产品权限应查看官方政策；长文输出不等于事实可靠。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-claude",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-gemini",
+    "rawCode": "AI-003",
+    "order": 3,
+    "name": "Gemini",
+    "category": "对话助手",
+    "provider": "Google",
+    "officialUrl": "https://gemini.google.com/",
+    "status": "verified_docs",
+    "statusNote": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://deepmind.google/models/gemini/",
+      "https://support.google.com/gemini/answer/13575153",
+      "https://support.google.com/gemini/answer/14579026"
+    ],
+    "answerFirst": "Gemini：Google的通用AI助手；与Gemini模型、AI Studio及Workspace集成产品属于不同入口。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "网页、App、Workspace及API的地区和账户条件不同。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-gemini",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-grok",
+    "rawCode": "AI-004",
+    "order": 4,
+    "name": "Grok",
+    "category": "对话助手",
+    "provider": "xAI（品牌与主体变化待核验）",
+    "officialUrl": "https://grok.com/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "Grok：通用问答与信息分析助手；与X平台的入口、权限应分别研究。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "社交平台信息并不一定可靠；主体名称、功能与价格需核对。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-grok",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-deepseek",
+    "rawCode": "AI-005",
+    "order": 5,
+    "name": "DeepSeek",
+    "category": "对话助手",
+    "provider": "深度求索",
+    "officialUrl": "https://chat.deepseek.com/",
+    "status": "verified_docs",
+    "statusNote": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://api-docs.deepseek.com/guides/build_a_chatbot/"
+    ],
+    "answerFirst": "DeepSeek：提供对话、推理及编程相关能力，另有开发者API。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "网页额度、API计费与开放模型许可证不能混为一谈。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-deepseek",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-kimi",
+    "rawCode": "AI-006",
+    "order": 6,
+    "name": "Kimi",
+    "category": "对话助手",
+    "provider": "月之暗面",
+    "officialUrl": "https://www.kimi.com/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "Kimi：中文知识工作助手，重点研究长文档、资料整理及复杂任务的适用性。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "实际文件容量及模型权限按产品页面确认；不上传未经许可的公司资料。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-kimi",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-qwen",
+    "rawCode": "AI-007",
+    "order": 7,
+    "name": "千问（Qwen）",
+    "category": "对话助手",
+    "provider": "阿里巴巴",
+    "officialUrl": "https://www.qianwen.com/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验；国际入口候选 https://chat.qwen.ai/"
+    ],
+    "answerFirst": "千问（Qwen）：中文通用AI助手；Qwen模型家族、国际对话入口与云端开发平台分别管理。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "不要把开放权重模型许可直接套用于网页版服务。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-qwen",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-doubao",
+    "rawCode": "AI-008",
+    "order": 8,
+    "name": "豆包",
+    "category": "对话助手",
+    "provider": "字节跳动",
+    "officialUrl": "https://www.doubao.com/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "豆包：面向中文对话、内容创作和多模态应用；开发者服务须单独研究。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "网页、手机、企业及API的模型能力和使用权限可能不同。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-doubao",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-yuanbao",
+    "rawCode": "AI-009",
+    "order": 9,
+    "name": "腾讯元宝",
+    "category": "对话助手",
+    "provider": "腾讯",
+    "officialUrl": "https://yuanbao.tencent.com/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "腾讯元宝：中文AI助手，适合研究日常问答、文档及腾讯生态相关入口。 适合从对话助手场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "不能假定所有腾讯服务数据均可被助手读取。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-yuanbao",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-microsoft-copilot",
+    "rawCode": "AI-010",
+    "order": 10,
+    "name": "Microsoft Copilot",
+    "category": "办公翻译",
+    "provider": "Microsoft",
+    "officialUrl": "https://copilot.microsoft.com/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "Microsoft Copilot：微软AI助手；消费版、Microsoft 365 Copilot与GitHub Copilot为不同产品。 适合从办公翻译场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "工作账户、许可和租户权限决定办公数据访问范围。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-microsoft-copilot",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-codex",
+    "rawCode": "AI-011",
+    "order": 11,
+    "name": "OpenAI Codex",
+    "category": "编程开发",
+    "provider": "OpenAI",
+    "officialUrl": "https://github.com/openai/codex",
+    "status": "verified_docs",
+    "statusNote": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://github.com/openai/codex",
+      "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+      "https://learn.chatgpt.com/docs/pricing"
+    ],
+    "answerFirst": "OpenAI Codex：编码代理；支持终端工作流，其他产品形态和权限按官方说明核对。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "ChatGPT额度和API key计费分开；禁止默认部署或提交生产代码。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-codex",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-antigravity",
+    "rawCode": "AI-012",
+    "order": 12,
+    "name": "Google Antigravity",
+    "category": "编程开发",
+    "provider": "Google",
+    "officialUrl": "https://antigravity.google/",
+    "status": "verified_docs",
+    "statusNote": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://antigravity.google/docs/overview/",
+      "https://antigravity.google/pricing",
+      "https://antigravity.google/docs/models/"
+    ],
+    "answerFirst": "Google Antigravity：面向代理式软件开发的产品体系，包含应用、CLI及IDE扩展等形态。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "具体模型、额度和执行权限随账户及版本变化；不可凭旧截图断言。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-antigravity",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-claude-code",
+    "rawCode": "AI-013",
+    "order": 13,
+    "name": "Claude Code",
+    "category": "编程开发",
+    "provider": "Anthropic",
+    "officialUrl": "https://code.claude.com/docs/en/overview",
+    "status": "verified_docs",
+    "statusNote": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://code.claude.com/docs/en/overview",
+      "https://www.anthropic.com/legal/supported-regions"
+    ],
+    "answerFirst": "Claude Code：面向代码仓库的开发代理，终端及编辑器等入口按文档使用。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "CLI登录、API key、权限批准及费用不能与Claude网页默认等同。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-claude-code",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-cursor",
+    "rawCode": "AI-014",
+    "order": 14,
+    "name": "Cursor",
+    "category": "编程开发",
+    "provider": "Cursor / Anysphere（主体待核验）",
+    "officialUrl": "https://cursor.com/",
+    "status": "verified_docs",
+    "statusNote": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://cursor.com/pricing"
+    ],
+    "answerFirst": "Cursor：AI代码编辑与代理工作环境，可研究项目上下文、代码修改及任务协作。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "模型费用及套餐权益须查最新价格；不保证第三方模型全部包含。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-cursor",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-github-copilot",
+    "rawCode": "AI-015",
+    "order": 15,
+    "name": "GitHub Copilot",
+    "category": "编程开发",
+    "provider": "GitHub",
+    "officialUrl": "https://github.com/features/copilot",
+    "status": "verified_docs",
+    "statusNote": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://github.com/features/copilot"
+    ],
+    "answerFirst": "GitHub Copilot：与GitHub及开发环境关联的编码助手，支持补全、聊天和代理等产品能力。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "组织许可和编辑器版本可能限制功能；生成代码需审查。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-github-copilot",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-devin-desktop",
+    "rawCode": "AI-016",
+    "order": 16,
+    "name": "Devin Desktop（原Windsurf）",
+    "category": "编程开发",
+    "provider": "Cognition",
+    "officialUrl": "https://devin.ai/desktop",
+    "status": "verified_docs",
+    "statusNote": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://devin.ai/desktop"
+    ],
+    "answerFirst": "Devin Desktop（原Windsurf）：原Windsurf改名后的桌面开发产品，旧教程需标记版本。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "不要将桌面产品和云端Devin代理的额度、授权混同。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-devin-desktop",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-google-ai-studio",
+    "rawCode": "AI-017",
+    "order": 17,
+    "name": "Google AI Studio",
+    "category": "编程开发",
+    "provider": "Google",
+    "officialUrl": "https://aistudio.google.com/",
+    "status": "verified_docs",
+    "statusNote": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://aistudio.google.com/welcome",
+      "https://ai.google/build/"
+    ],
+    "answerFirst": "Google AI Studio：Gemini API的开发与提示实验入口；用于原型、模型试验及API开发。 适合从编程开发场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "免费试验额度与生产API价格不同；地区、数据使用条款必须核对。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-google-ai-studio",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-perplexity",
+    "rawCode": "AI-018",
+    "order": 18,
+    "name": "Perplexity",
+    "category": "搜索研究",
+    "provider": "Perplexity",
+    "officialUrl": "https://www.perplexity.ai/",
+    "status": "verified_docs",
+    "statusNote": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://www.perplexity.ai/zh/hub/products/search"
+    ],
+    "answerFirst": "Perplexity：以检索与来源引用为主要特色的AI搜索平台。 适合从搜索研究场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "存在引文错误及过时来源，不能把引用数量作为正确率。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-perplexity",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-notebooklm",
+    "rawCode": "AI-019",
+    "order": 19,
+    "name": "Gemini Notebook（原NotebookLM）",
+    "category": "搜索研究",
+    "provider": "Google",
+    "officialUrl": "https://workspace.google.com/products/gemini-notebook/",
+    "status": "verified_docs",
+    "statusNote": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://workspace.google.com/products/gemini-notebook/"
+    ],
+    "answerFirst": "Gemini Notebook（原NotebookLM）：基于用户提供来源进行学习及研究，原NotebookLM名称保留为别名。 适合从搜索研究场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "来源覆盖、账户权限、文件上限及音频功能按当前文档确认。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-notebooklm",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-elicit",
+    "rawCode": "AI-020",
+    "order": 20,
+    "name": "Elicit",
+    "category": "搜索研究",
+    "provider": "Elicit",
+    "officialUrl": "https://elicit.com/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "Elicit：文献发现、研究问题及证据提取工具，适合辅助学术检索。 适合从搜索研究场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "检索范围及提取可能遗漏，不替代完整系统综述。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-elicit",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-consensus",
+    "rawCode": "AI-021",
+    "order": 21,
+    "name": "Consensus",
+    "category": "搜索研究",
+    "provider": "Consensus",
+    "officialUrl": "https://consensus.app/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "Consensus：面向学术文献的AI搜索与研究辅助工具。 适合从搜索研究场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "研究间存在异质性，不能把简化结论当作科学共识。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-consensus",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-midjourney",
+    "rawCode": "AI-022",
+    "order": 22,
+    "name": "Midjourney",
+    "category": "图像设计",
+    "provider": "Midjourney",
+    "officialUrl": "https://www.midjourney.com/",
+    "status": "verified_docs",
+    "statusNote": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://www.midjourney.com/"
+    ],
+    "answerFirst": "Midjourney：生成式图像创作平台，重点研究画面构图、风格及编辑工作流。 适合从图像设计场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "商用权限、公开展示、隐私模式及输出规格依实际条款。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-midjourney",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-chatgpt-image",
+    "rawCode": "AI-023",
+    "order": 23,
+    "name": "ChatGPT Image",
+    "category": "图像设计",
+    "provider": "OpenAI",
+    "officialUrl": "https://chatgpt.com/",
+    "status": "verified_docs",
+    "statusNote": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://chatgpt.com/pricing/"
+    ],
+    "answerFirst": "ChatGPT Image：ChatGPT图像生成与编辑功能；具体模型名、分辨率和API入口随版本调整。 适合从图像设计场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "生成图片不等于可编辑设计源文件；尊重肖像权及版权。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-chatgpt-image",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-adobe-firefly",
+    "rawCode": "AI-024",
+    "order": 24,
+    "name": "Adobe Firefly",
+    "category": "图像设计",
+    "provider": "Adobe",
+    "officialUrl": "https://firefly.adobe.com/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "Adobe Firefly：Adobe生成式创意产品体系，适合研究图像生成与编辑工作流。 适合从图像设计场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "不同模型和订阅的版权条款、积分及功能可能不同。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-adobe-firefly",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-canva-ai",
+    "rawCode": "AI-025",
+    "order": 25,
+    "name": "Canva AI",
+    "category": "图像设计",
+    "provider": "Canva",
+    "officialUrl": "https://www.canva.com/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "Canva AI：集成在设计平台内的AI创作辅助能力，可用于海报及社交设计。 适合从图像设计场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "模板素材、生成内容及商业使用许可需分别核实。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-canva-ai",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-flux",
+    "rawCode": "AI-026",
+    "order": 26,
+    "name": "FLUX",
+    "category": "图像设计",
+    "provider": "Black Forest Labs",
+    "officialUrl": "https://bfl.ai/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "FLUX：图像生成模型家族；API、开放权重和第三方托管属于不同使用方式。 适合从图像设计场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "不同版本许可证、硬件要求及API计费不同。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-flux",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-ideogram",
+    "rawCode": "AI-027",
+    "order": 27,
+    "name": "Ideogram",
+    "category": "图像设计",
+    "provider": "Ideogram",
+    "officialUrl": "https://ideogram.ai/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "Ideogram：生成式图像工具，适合研究文字排版与海报视觉。 适合从图像设计场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "生成Logo并不代表具有商标独占权；准确文字仍需人工校对。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-ideogram",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-runway",
+    "rawCode": "AI-028",
+    "order": 28,
+    "name": "Runway",
+    "category": "视频制作",
+    "provider": "Runway",
+    "officialUrl": "https://runway.com/",
+    "status": "verified_docs",
+    "statusNote": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://runway.com/product"
+    ],
+    "answerFirst": "Runway：AI媒体创作平台，适合视频生成、镜头编辑及创意制作研究。 适合从视频制作场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "生成耗时、模型选择及版权条件依版本；不使用未经授权的人像。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-runway",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-google-flow",
+    "rawCode": "AI-029",
+    "order": 29,
+    "name": "Google Flow",
+    "category": "视频制作",
+    "provider": "Google",
+    "officialUrl": "https://labs.google/fx/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验；Google产品总览 https://ai.google/products/"
+    ],
+    "answerFirst": "Google Flow：Google的生成式视频创作工作流；与Veo模型及其他产品入口区分。 适合从视频制作场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "入口、模型、国家及积分条件需查当期官方页面。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-google-flow",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-kling-ai",
+    "rawCode": "AI-030",
+    "order": 30,
+    "name": "可灵AI",
+    "category": "视频制作",
+    "provider": "快手",
+    "officialUrl": "https://klingai.com/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "可灵AI：生成式视频与图像创作工具，重点研究图生视频、镜头及素材一致性。 适合从视频制作场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "地区入口、积分及商用条件需核对，不保证无水印。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-kling-ai",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-jimeng",
+    "rawCode": "AI-031",
+    "order": 31,
+    "name": "即梦AI",
+    "category": "视频制作",
+    "provider": "字节跳动",
+    "officialUrl": "https://jimeng.jianying.com/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "即梦AI：面向图像和视频创作的产品，适合研究中文提示及短视频工作流。 适合从视频制作场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "生成视频不等于原图像素无损动画；权益按当前页面。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-jimeng",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-sora",
+    "rawCode": "AI-032",
+    "order": 32,
+    "name": "Sora（历史档案）",
+    "category": "视频制作",
+    "provider": "OpenAI",
+    "officialUrl": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+    "status": "historical",
+    "statusNote": "历史档案（网页/App停止）",
+    "sources": [
+      "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation"
+    ],
+    "answerFirst": "Sora（历史档案）：OpenAI历史视频生成产品；官方说明网页和App体验于2026-04-26停止。 适合从视频制作场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "不得继续展示已停止服务的旧注册入口或承诺可用。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-sora",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-elevenlabs",
+    "rawCode": "AI-033",
+    "order": 33,
+    "name": "ElevenLabs",
+    "category": "语音音乐",
+    "provider": "ElevenLabs",
+    "officialUrl": "https://elevenlabs.io/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "ElevenLabs：AI语音合成与音频创作服务，适合旁白、多语言和语音工作流研究。 适合从语音音乐场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "声音克隆必须有相应授权，禁止冒充他人；额度及商用条款需核对。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-elevenlabs",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-suno",
+    "rawCode": "AI-034",
+    "order": 34,
+    "name": "Suno",
+    "category": "语音音乐",
+    "provider": "Suno",
+    "officialUrl": "https://suno.com/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "Suno：生成式音乐工具，适合研究原创歌曲构思、歌词与音频输出。 适合从语音音乐场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "不保证输出具有排他版权，不仿冒歌手或使用未授权歌词。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-suno",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-udio",
+    "rawCode": "AI-035",
+    "order": 35,
+    "name": "Udio",
+    "category": "语音音乐",
+    "provider": "Udio",
+    "officialUrl": "https://www.udio.com/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "Udio：AI音乐生成产品，适合研究音乐片段创作与后续编辑。 适合从语音音乐场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "当前下载、分享及授权条件须逐项核实，不能照搬旧教程。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-udio",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-notion-ai",
+    "rawCode": "AI-036",
+    "order": 36,
+    "name": "Notion AI",
+    "category": "办公翻译",
+    "provider": "Notion",
+    "officialUrl": "https://www.notion.com/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "Notion AI：知识工作空间中的AI能力，适合笔记、文档及授权工作区检索。 适合从办公翻译场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "成员权限、工作区数据和外部连接器须单独管理。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-notion-ai",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-gamma",
+    "rawCode": "AI-037",
+    "order": 37,
+    "name": "Gamma",
+    "category": "办公翻译",
+    "provider": "Gamma",
+    "officialUrl": "https://gamma.app/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "Gamma：面向演示文稿与内容表达的AI创作工具。 适合从办公翻译场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "网页演示与PPTX可编辑性可能不同；不虚构统计数据。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-gamma",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-deepl",
+    "rawCode": "AI-038",
+    "order": 38,
+    "name": "DeepL",
+    "category": "办公翻译",
+    "provider": "DeepL",
+    "officialUrl": "https://www.deepl.com/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "DeepL：机器翻译与写作辅助工具，适合多语言文档及术语管理研究。 适合从办公翻译场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "敏感文档须核对数据处理及订阅条款；译文需人工复核。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-deepl",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-grammarly",
+    "rawCode": "AI-039",
+    "order": 39,
+    "name": "Grammarly",
+    "category": "办公翻译",
+    "provider": "Grammarly（品牌主体待核验）",
+    "officialUrl": "https://www.grammarly.com/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "Grammarly：英语写作辅助与文本修订工具，关注语言、语气及写作工作流。 适合从办公翻译场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "插件权限、数据处理及收费权益以当前条款为准。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-grammarly",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-ollama",
+    "rawCode": "AI-040",
+    "order": 40,
+    "name": "Ollama",
+    "category": "本地与自动化",
+    "provider": "Ollama",
+    "officialUrl": "https://ollama.com/",
+    "status": "verified_docs",
+    "statusNote": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://huggingface.co/docs/hub/en/ollama"
+    ],
+    "answerFirst": "Ollama：用于在本地环境运行兼容模型的工具，提供命令行等工作方式。 适合从本地与自动化场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "本地运行不等于所有扩展及请求均离线；模型许可及硬件需核对。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-ollama",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-lm-studio",
+    "rawCode": "AI-041",
+    "order": 41,
+    "name": "LM Studio",
+    "category": "本地与自动化",
+    "provider": "LM Studio",
+    "officialUrl": "https://lmstudio.ai/",
+    "status": "verified_docs",
+    "statusNote": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://huggingface.co/docs/hub/en/local-apps"
+    ],
+    "answerFirst": "LM Studio：桌面本地模型管理与推理工具，适合研究图形化使用。 适合从本地与自动化场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "支持平台、架构及模型格式取决于版本；本地API不应未经授权暴露。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-lm-studio",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-hugging-face",
+    "rawCode": "AI-042",
+    "order": 42,
+    "name": "Hugging Face",
+    "category": "本地与自动化",
+    "provider": "Hugging Face",
+    "officialUrl": "https://huggingface.co/",
+    "status": "verified_docs",
+    "statusNote": "有官方资料支持；实际账户及功能未测试",
+    "sources": [
+      "https://huggingface.co/docs/hub/en/local-apps"
+    ],
+    "answerFirst": "Hugging Face：模型、数据集及演示应用的协作平台，适合模型发现和许可证核查。 适合从本地与自动化场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "平台上有第三方上传内容，不代表全部经过官方安全审核。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-hugging-face",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-openrouter",
+    "rawCode": "AI-043",
+    "order": 43,
+    "name": "OpenRouter",
+    "category": "本地与自动化",
+    "provider": "OpenRouter",
+    "officialUrl": "https://openrouter.ai/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "OpenRouter：多模型API路由服务，可研究不同提供商、用量及费用口径。 适合从本地与自动化场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "模型提供商、数据路由及政策变化需单独确认；不公开API密钥。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-openrouter",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-dify",
+    "rawCode": "AI-044",
+    "order": 44,
+    "name": "Dify",
+    "category": "本地与自动化",
+    "provider": "Dify",
+    "officialUrl": "https://dify.ai/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "Dify：用于构建LLM应用与工作流的平台，可研究知识库及模型连接。 适合从本地与自动化场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "自托管与云端服务条款不同；模型费用和数据访问不能忽略。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-dify",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "toolId": "ai-n8n",
+    "rawCode": "AI-045",
+    "order": 45,
+    "name": "n8n",
+    "category": "本地与自动化",
+    "provider": "n8n",
+    "officialUrl": "https://n8n.io/",
+    "status": "candidate",
+    "statusNote": "研究候选；正式发布前核验官方入口及现行功能",
+    "sources": [
+      "待核验"
+    ],
+    "answerFirst": "n8n：工作流自动化工具，可将授权应用和AI服务连接起来。 适合从本地与自动化场景开展研究。具体产品权益应以可查的官方资料及用户实际账户为准。",
+    "limitations": "自托管许可证与云端计费不同；不得自动发布未经审核文章或暴露凭据。",
+    "canonicalUrl": "/ai/",
+    "anchor": "#ai-n8n",
+    "checkedAt": "2026-12-09"
+  }
+]

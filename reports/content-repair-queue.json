@@ -1,0 +1,19 @@
+[
+  {
+    "queueId": "Q-01",
+    "category": "tier_3_expansion_backlog",
+    "status": "deferred_post_launch",
+    "items": [
+      "待部署上线并取得 GSC / Bing 授权查询数据后，再依据高曝光低点击需求词从 2,748 组候选词中扩写三级深比长尾页。"
+    ]
+  },
+  {
+    "queueId": "Q-02",
+    "category": "prelaunch_human_approval",
+    "status": "awaiting_user_approval",
+    "items": [
+      "23 份实测与解锁截图（review-required -> approved）人工终审",
+      "34 家品牌官网注册入口域名与 32 组优惠码实时可用性人工抽检"
+    ]
+  }
+]

@@ -1,0 +1,51 @@
+:root {
+  /* Archive Intelligence 主站色彩系统 */
+  --ci-bg: #F7FAF9;
+  --ci-surface: #FFFFFF;
+  --ci-surface-mist: #E7F0ED;
+  --ci-surface-subtle: #F0F6F4;
+  --ci-primary: #174C48;
+  --ci-primary-hover: #113B38;
+  --ci-secondary: #538B7B;
+  --ci-accent-mint: #2D7A67;
+  --ci-text: #213431;
+  --ci-text-muted: #50645F;
+  --ci-text-weak: #66857C;
+  --ci-border: #DCE5E1;
+  --ci-border-strong: #C2D2CC;
+
+  /* 状态语义色彩（非唯一区分通道，均配合文字与标识） */
+  --ci-status-ok-bg: #E6F4EF;
+  --ci-status-ok-text: #145A46;
+  --ci-status-warn-bg: #FEF6E6;
+  --ci-status-warn-text: #8A5300;
+  --ci-status-fail-bg: #FCEEEF;
+  --ci-status-fail-text: #9E2634;
+  --ci-status-neutral-bg: #EEF3F2;
+  --ci-status-neutral-text: #465B56;
+
+  /* Dark Network Observatory 专业图表色彩 */
+  --dno-bg: #101827;
+  --dno-panel-1: #172235;
+  --dno-panel-2: #1E2B40;
+  --dno-border: #334155;
+  --dno-grid: #29374B;
+  --dno-text: #F1F5F9;
+  --dno-text-muted: #B3C0D1;
+  --dno-series: #8CA9D6;
+  --dno-ok: #54C6A0;
+  --dno-cond: #E7B96B;
+  --dno-fail: #F08B94;
+  --dno-unknown: #A0AABC;
+  --dno-accent: #6EE7B7;
+
+  /* 字体与度量 */
+  --ci-font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --ci-font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  --ci-radius-sm: 6px;
+  --ci-radius-md: 10px;
+  --ci-radius-lg: 14px;
+  --ci-container-max: 1240px;
+  --ci-shadow-sm: 0 1px 2px rgba(23, 76, 72, 0.05);
+  --ci-shadow-md: 0 6px 20px rgba(23, 76, 72, 0.07);
+}

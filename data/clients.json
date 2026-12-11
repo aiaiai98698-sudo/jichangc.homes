@@ -1,0 +1,758 @@
+[
+  {
+    "clientId": "clash-verge-rev",
+    "order": 1,
+    "name": "Clash Verge Rev",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "officialUrl": "https://github.com/clash-verge-rev/clash-verge-rev",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "桌面图形客户端，项目说明支持Windows、macOS与Linux；原资料记录Mihomo、规则及TUN。",
+    "researchFocus": "Mihomo、Clash YAML、系统代理与TUN",
+    "answerFirst": "Clash Verge Rev是面向Windows、macOS、Linux的网络配置与连接管理软件档案。本文重点研究Mihomo、Clash YAML、系统代理与TUN，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。桌面图形客户端，项目说明支持Windows、macOS与Linux；原资料记录Mihomo、规则及TUN。",
+    "cores": [
+      "Mihomo",
+      "Clash"
+    ],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "Clash Verge Rev下载与使用指南：Mihomo、Clash YAML、系统代理与TUN",
+    "seoH1": "Clash Verge Rev客户端详解：Mihomo、Clash YAML、系统代理与TUN、安装条件与常见问题",
+    "seoDescription": "了解Clash Verge Rev的官方入口、Mihomo、Clash YAML、系统代理与TUN、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#clash-verge-rev",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "v2rayn",
+    "order": 2,
+    "name": "v2rayN",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "officialUrl": "https://github.com/2dust/v2rayN",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "项目说明支持Xray、sing-box等核心及三大桌面平台；具体协议按选用核心与版本核对。",
+    "researchFocus": "多核心、节点管理与配置格式",
+    "answerFirst": "v2rayN是面向Windows、macOS、Linux的网络配置与连接管理软件档案。本文重点研究多核心、节点管理与配置格式，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明支持Xray、sing-box等核心及三大桌面平台；具体协议按选用核心与版本核对。",
+    "cores": [
+      "Xray",
+      "sing-box"
+    ],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "v2rayN下载与使用指南：多核心、节点管理与配置格式",
+    "seoH1": "v2rayN客户端详解：多核心、节点管理与配置格式、安装条件与常见问题",
+    "seoDescription": "了解v2rayN的官方入口、多核心、节点管理与配置格式、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#v2rayn",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "flclash",
+    "order": 3,
+    "name": "FlClash",
+    "platforms": [
+      "Windows",
+      "Android",
+      "macOS",
+      "Linux"
+    ],
+    "officialUrl": "https://github.com/concord-net/FlClash",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "原仓库chen08209/FlClash本次访问跳转至concord-net/FlClash；保留原地址供历史教程识别。项目基于ClashMeta。",
+    "researchFocus": "跨平台规则管理与Clash配置",
+    "answerFirst": "FlClash是面向Windows、Android、macOS、Linux的网络配置与连接管理软件档案。本文重点研究跨平台规则管理与Clash配置，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。原仓库chen08209/FlClash本次访问跳转至concord-net/FlClash；保留原地址供历史教程识别。项目基于ClashMeta。",
+    "cores": [
+      "ClashMeta",
+      "Clash"
+    ],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "FlClash下载与使用指南：跨平台规则管理与Clash配置",
+    "seoH1": "FlClash客户端详解：跨平台规则管理与Clash配置、安装条件与常见问题",
+    "seoDescription": "了解FlClash的官方入口、跨平台规则管理与Clash配置、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#flclash",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "clash-nyanpasu",
+    "order": 4,
+    "name": "Clash Nyanpasu",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "officialUrl": "https://github.com/LibNyanpasu/clash-nyanpasu",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "原资料记录桌面配置管理及多内核；各核心与平台的具体发行资产以项目版本为准。",
+    "researchFocus": "桌面配置增强、内核与迁移",
+    "answerFirst": "Clash Nyanpasu是面向Windows、macOS、Linux的网络配置与连接管理软件档案。本文重点研究桌面配置增强、内核与迁移，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。原资料记录桌面配置管理及多内核；各核心与平台的具体发行资产以项目版本为准。",
+    "cores": [],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "Clash Nyanpasu下载与使用指南：桌面配置增强、内核与迁移",
+    "seoH1": "Clash Nyanpasu客户端详解：桌面配置增强、内核与迁移、安装条件与常见问题",
+    "seoDescription": "了解Clash Nyanpasu的官方入口、桌面配置增强、内核与迁移、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#clash-nyanpasu",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "hiddify",
+    "order": 5,
+    "name": "Hiddify",
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS/iPadOS",
+      "macOS",
+      "Linux"
+    ],
+    "officialUrl": "https://github.com/hiddify/hiddify-app",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "项目资料列出sing-box、Xray及多种协议支持；具体功能以平台发行版为准。",
+    "researchFocus": "跨平台多协议及配置导入",
+    "answerFirst": "Hiddify是面向Windows、Android、iOS/iPadOS、macOS、Linux的网络配置与连接管理软件档案。本文重点研究跨平台多协议及配置导入，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目资料列出sing-box、Xray及多种协议支持；具体功能以平台发行版为准。",
+    "cores": [
+      "Xray",
+      "sing-box"
+    ],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "Hiddify下载与使用指南：跨平台多协议及配置导入",
+    "seoH1": "Hiddify客户端详解：跨平台多协议及配置导入、安装条件与常见问题",
+    "seoDescription": "了解Hiddify的官方入口、跨平台多协议及配置导入、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#hiddify",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "karing",
+    "order": 6,
+    "name": "Karing",
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS/iPadOS",
+      "macOS",
+      "Linux"
+    ],
+    "officialUrl": "https://github.com/KaringX/karing",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "项目说明支持Clash/sing-box路由规则；原资料将其列为sing-box系跨平台客户端。",
+    "researchFocus": "多订阅、路由规则与sing-box生态",
+    "answerFirst": "Karing是面向Windows、Android、iOS/iPadOS、macOS、Linux的网络配置与连接管理软件档案。本文重点研究多订阅、路由规则与sing-box生态，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明支持Clash/sing-box路由规则；原资料将其列为sing-box系跨平台客户端。",
+    "cores": [
+      "Clash",
+      "sing-box"
+    ],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "Karing下载与使用指南：多订阅、路由规则与sing-box生态",
+    "seoH1": "Karing客户端详解：多订阅、路由规则与sing-box生态、安装条件与常见问题",
+    "seoDescription": "了解Karing的官方入口、多订阅、路由规则与sing-box生态、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#karing",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "clash-mi",
+    "order": 7,
+    "name": "Clash Mi",
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS/iPadOS",
+      "macOS",
+      "Linux"
+    ],
+    "officialUrl": "https://github.com/KaringX/clashmi",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "项目名称及说明明确覆盖上述五类系统；具体发布包和系统要求以版本为准。",
+    "researchFocus": "跨平台Mihomo与YAML配置",
+    "answerFirst": "Clash Mi是面向Windows、Android、iOS/iPadOS、macOS、Linux的网络配置与连接管理软件档案。本文重点研究跨平台Mihomo与YAML配置，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目名称及说明明确覆盖上述五类系统；具体发布包和系统要求以版本为准。",
+    "cores": [
+      "Mihomo"
+    ],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "Clash Mi下载与使用指南：跨平台Mihomo与YAML配置",
+    "seoH1": "Clash Mi客户端详解：跨平台Mihomo与YAML配置、安装条件与常见问题",
+    "seoDescription": "了解Clash Mi的官方入口、跨平台Mihomo与YAML配置、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#clash-mi",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "clash-party",
+    "order": 8,
+    "name": "Clash Party",
+    "platforms": [
+      "Windows（原资料）；macOS",
+      "Linux安装包需按发行版核对"
+    ],
+    "officialUrl": "https://github.com/mihomo-party-org/clash-party",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "本次核验项目已使用Clash Party名称，官方发布页仍可见发布记录。旧名称保留为别名。",
+    "researchFocus": "项目更名、配置迁移及覆写",
+    "answerFirst": "Clash Party是面向Windows（原资料）；macOS、Linux安装包需按发行版核对的网络配置与连接管理软件档案。本文重点研究项目更名、配置迁移及覆写，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。本次核验项目已使用Clash Party名称，官方发布页仍可见发布记录。旧名称保留为别名。",
+    "cores": [
+      "Clash"
+    ],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "Clash Party下载与使用指南：项目更名、配置迁移及覆写",
+    "seoH1": "Clash Party客户端详解：项目更名、配置迁移及覆写、安装条件与常见问题",
+    "seoDescription": "了解Clash Party的官方入口、项目更名、配置迁移及覆写、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#clash-party",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "v2rayng",
+    "order": 9,
+    "name": "v2rayNG",
+    "platforms": [
+      "Android"
+    ],
+    "officialUrl": "https://github.com/2dust/v2rayNG",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "项目说明为Android客户端，支持Xray及v2fly核心；不要与桌面v2rayN混同。",
+    "researchFocus": "Android节点管理、Xray与v2fly",
+    "answerFirst": "v2rayNG是面向Android的网络配置与连接管理软件档案。本文重点研究Android节点管理、Xray与v2fly，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为Android客户端，支持Xray及v2fly核心；不要与桌面v2rayN混同。",
+    "cores": [
+      "Xray"
+    ],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "v2rayNG下载与使用指南：Android节点管理、Xray与v2fly",
+    "seoH1": "v2rayNG客户端详解：Android节点管理、Xray与v2fly、安装条件与常见问题",
+    "seoDescription": "了解v2rayNG的官方入口、Android节点管理、Xray与v2fly、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#v2rayng",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "clash-meta-for-android",
+    "order": 10,
+    "name": "Clash Meta for Android",
+    "platforms": [
+      "Android"
+    ],
+    "officialUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "官方仓库说明为Android规则隧道应用；包名com.github.metacubex.clash.meta。",
+    "researchFocus": "Android规则配置、VPN权限及订阅",
+    "answerFirst": "Clash Meta for Android是面向Android的网络配置与连接管理软件档案。本文重点研究Android规则配置、VPN权限及订阅，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方仓库说明为Android规则隧道应用；包名com.github.metacubex.clash.meta。",
+    "cores": [
+      "Clash"
+    ],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "Clash Meta for Android下载与使用指南：Android规则配置、VPN权限及订阅",
+    "seoH1": "Clash Meta for Android客户端详解：Android规则配置、VPN权限及订阅、安装条件与常见问题",
+    "seoDescription": "了解Clash Meta for Android的官方入口、Android规则配置、VPN权限及订阅、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#clash-meta-for-android",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "nekobox-android",
+    "order": 11,
+    "name": "NekoBox for Android",
+    "platforms": [
+      "Android"
+    ],
+    "officialUrl": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "原项目于2026-11-21归档；原资料亦记录其同名Google Play版本被第三方控制的警告。",
+    "researchFocus": "历史客户端、维护归档及迁移",
+    "answerFirst": "NekoBox for Android是面向Android的网络配置与连接管理软件档案。本文重点研究历史客户端、维护归档及迁移，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。原项目于2026-11-21归档；原资料亦记录其同名Google Play版本被第三方控制的警告。",
+    "cores": [],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "NekoBox for Android下载与使用指南：历史客户端、维护归档及迁移",
+    "seoH1": "NekoBox for Android客户端详解：历史客户端、维护归档及迁移、安装条件与常见问题",
+    "seoDescription": "了解NekoBox for Android的官方入口、历史客户端、维护归档及迁移、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#nekobox-android",
+    "maintenanceStatus": "archived_note"
+  },
+  {
+    "clientId": "sing-box-android",
+    "order": 12,
+    "name": "sing-box for Android",
+    "platforms": [
+      "Android"
+    ],
+    "officialUrl": "https://sing-box.sagernet.org/clients/",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "官方客户端目录确认Android入口；配置与协议应按sing-box文档及实际版本核对。",
+    "researchFocus": "官方图形客户端与原生配置",
+    "answerFirst": "sing-box for Android是面向Android的网络配置与连接管理软件档案。本文重点研究官方图形客户端与原生配置，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方客户端目录确认Android入口；配置与协议应按sing-box文档及实际版本核对。",
+    "cores": [
+      "sing-box"
+    ],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "sing-box for Android下载与使用指南：官方图形客户端与原生配置",
+    "seoH1": "sing-box for Android客户端详解：官方图形客户端与原生配置、安装条件与常见问题",
+    "seoDescription": "了解sing-box for Android的官方入口、官方图形客户端与原生配置、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#sing-box-android",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "shadowrocket",
+    "order": 13,
+    "name": "Shadowrocket",
+    "platforms": [
+      "iOS/iPadOS（原资料）；其他Apple设备以商店为准"
+    ],
+    "officialUrl": "https://apps.apple.com/us/app/shadowrocket/id932747118",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "App Store产品页已核对；软件是网络工具，不附送机场服务或节点。",
+    "researchFocus": "Apple设备规则代理、订阅及购买条件",
+    "answerFirst": "Shadowrocket是面向iOS/iPadOS（原资料）；其他Apple设备以商店为准的网络配置与连接管理软件档案。本文重点研究Apple设备规则代理、订阅及购买条件，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；软件是网络工具，不附送机场服务或节点。",
+    "cores": [],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "Shadowrocket下载与使用指南：Apple设备规则代理、订阅及购买条件",
+    "seoH1": "Shadowrocket客户端详解：Apple设备规则代理、订阅及购买条件、安装条件与常见问题",
+    "seoDescription": "了解Shadowrocket的官方入口、Apple设备规则代理、订阅及购买条件、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#shadowrocket",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "stash",
+    "order": 14,
+    "name": "Stash",
+    "platforms": [
+      "iOS/iPadOS（原资料）；Apple TV等以商店为准"
+    ],
+    "officialUrl": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "App Store产品页已核对；具体协议、覆写及平台支持参考对应版本。",
+    "researchFocus": "Clash风格规则、策略组与覆写",
+    "answerFirst": "Stash是面向iOS/iPadOS（原资料）；Apple TV等以商店为准的网络配置与连接管理软件档案。本文重点研究Clash风格规则、策略组与覆写，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；具体协议、覆写及平台支持参考对应版本。",
+    "cores": [
+      "Clash"
+    ],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "Stash下载与使用指南：Clash风格规则、策略组与覆写",
+    "seoH1": "Stash客户端详解：Clash风格规则、策略组与覆写、安装条件与常见问题",
+    "seoDescription": "了解Stash的官方入口、Clash风格规则、策略组与覆写、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#stash",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "quantumult-x",
+    "order": 15,
+    "name": "Quantumult X",
+    "platforms": [
+      "iOS/iPadOS（原资料）；其他Apple设备以商店为准"
+    ],
+    "officialUrl": "https://apps.apple.com/us/app/quantumult-x/id1443988620",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "App Store产品页已核对；原资料记录高级规则、重写、脚本功能。",
+    "researchFocus": "规则、请求重写、脚本与DNS",
+    "answerFirst": "Quantumult X是面向iOS/iPadOS（原资料）；其他Apple设备以商店为准的网络配置与连接管理软件档案。本文重点研究规则、请求重写、脚本与DNS，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；原资料记录高级规则、重写、脚本功能。",
+    "cores": [],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "Quantumult X下载与使用指南：规则、请求重写、脚本与DNS",
+    "seoH1": "Quantumult X客户端详解：规则、请求重写、脚本与DNS、安装条件与常见问题",
+    "seoDescription": "了解Quantumult X的官方入口、规则、请求重写、脚本与DNS、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#quantumult-x",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "surge-ios",
+    "order": 16,
+    "name": "Surge 5",
+    "platforms": [
+      "iOS/iPadOS"
+    ],
+    "officialUrl": "https://apps.apple.com/us/app/surge-5/id1442620678",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "App Store产品页已核对；原资料记录应用内购买，具体授权和功能按地区与版本核对。",
+    "researchFocus": "移动端网络诊断、规则与授权",
+    "answerFirst": "Surge 5是面向iOS/iPadOS的网络配置与连接管理软件档案。本文重点研究移动端网络诊断、规则与授权，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；原资料记录应用内购买，具体授权和功能按地区与版本核对。",
+    "cores": [],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "Surge 5下载与使用指南：移动端网络诊断、规则与授权",
+    "seoH1": "Surge 5客户端详解：移动端网络诊断、规则与授权、安装条件与常见问题",
+    "seoDescription": "了解Surge 5的官方入口、移动端网络诊断、规则与授权、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#surge-ios",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "sing-box-ios",
+    "order": 17,
+    "name": "sing-box for iOS",
+    "platforms": [
+      "iOS/iPadOS"
+    ],
+    "officialUrl": "https://sing-box.sagernet.org/clients/apple/",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "官方Apple平台文档确认SFI/SFM/SFT命名体系；App Store名称与分发渠道可能变化，实际入口需从该文档复核。",
+    "researchFocus": "Apple官方客户端、配置及分发状态",
+    "answerFirst": "sing-box for iOS是面向iOS/iPadOS的网络配置与连接管理软件档案。本文重点研究Apple官方客户端、配置及分发状态，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方Apple平台文档确认SFI/SFM/SFT命名体系；App Store名称与分发渠道可能变化，实际入口需从该文档复核。",
+    "cores": [],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "sing-box for iOS下载与使用指南：Apple官方客户端、配置及分发状态",
+    "seoH1": "sing-box for iOS客户端详解：Apple官方客户端、配置及分发状态、安装条件与常见问题",
+    "seoDescription": "了解sing-box for iOS的官方入口、Apple官方客户端、配置及分发状态、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#sing-box-ios",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "streisand",
+    "order": 18,
+    "name": "Streisand",
+    "platforms": [
+      "iOS/iPadOS"
+    ],
+    "officialUrl": "https://apps.apple.com/us/app/streisand/id6450534064",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "App Store产品页已核对；原资料列举VLESS、VMess、Trojan及Hysteria等，具体版本支持需确认。",
+    "researchFocus": "多协议节点及Apple端版本条件",
+    "answerFirst": "Streisand是面向iOS/iPadOS的网络配置与连接管理软件档案。本文重点研究多协议节点及Apple端版本条件，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。App Store产品页已核对；原资料列举VLESS、VMess、Trojan及Hysteria等，具体版本支持需确认。",
+    "cores": [],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Hysteria 2",
+      "Hysteria",
+      "HTTP"
+    ],
+    "seoTitle": "Streisand下载与使用指南：多协议节点及Apple端版本条件",
+    "seoH1": "Streisand客户端详解：多协议节点及Apple端版本条件、安装条件与常见问题",
+    "seoDescription": "了解Streisand的官方入口、多协议节点及Apple端版本条件、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#streisand",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "potatso",
+    "order": 19,
+    "name": "Potatso",
+    "platforms": [
+      "iOS/iPadOS（原资料）"
+    ],
+    "officialUrl": "https://apps.apple.com/us/app/potatso/id1239860606",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "本次商店资料称其兼容Mihomo(Clash)，并列出月订阅、年订阅或一次性购买；原旧协议描述作为历史资料。",
+    "researchFocus": "协议兼容、产品变化及软件付费",
+    "answerFirst": "Potatso是面向iOS/iPadOS（原资料）的网络配置与连接管理软件档案。本文重点研究协议兼容、产品变化及软件付费，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。本次商店资料称其兼容Mihomo(Clash)，并列出月订阅、年订阅或一次性购买；原旧协议描述作为历史资料。",
+    "cores": [
+      "Mihomo",
+      "Clash"
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "SOCKS",
+      "HTTP"
+    ],
+    "seoTitle": "Potatso下载与使用指南：协议兼容、产品变化及软件付费",
+    "seoH1": "Potatso客户端详解：协议兼容、产品变化及软件付费、安装条件与常见问题",
+    "seoDescription": "了解Potatso的官方入口、协议兼容、产品变化及软件付费、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#potatso",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "oneclick",
+    "order": 20,
+    "name": "OneClick",
+    "platforms": [
+      "iOS/iPadOS（原资料）；其他Apple设备以商店为准"
+    ],
+    "officialUrl": "https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "商店资料列出Shadowsocks、Trojan、VMess等；原资料还记录订阅链接能力，须按版本核对。",
+    "researchFocus": "轻量客户端与软件身份辨别",
+    "answerFirst": "OneClick是面向iOS/iPadOS（原资料）；其他Apple设备以商店为准的网络配置与连接管理软件档案。本文重点研究轻量客户端与软件身份辨别，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。商店资料列出Shadowsocks、Trojan、VMess等；原资料还记录订阅链接能力，须按版本核对。",
+    "cores": [],
+    "protocols": [
+      "VMess",
+      "Shadowsocks",
+      "Trojan",
+      "SOCKS",
+      "HTTP"
+    ],
+    "seoTitle": "OneClick下载与使用指南：轻量客户端与软件身份辨别",
+    "seoH1": "OneClick客户端详解：轻量客户端与软件身份辨别、安装条件与常见问题",
+    "seoDescription": "了解OneClick的官方入口、轻量客户端与软件身份辨别、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#oneclick",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "surge-mac",
+    "order": 21,
+    "name": "Surge Mac",
+    "platforms": [
+      "macOS"
+    ],
+    "officialUrl": "https://nssurge.com/support/mac/release-notes/",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "官方网站提供Mac版本发布说明，官方购买FAQ明确Mac版并非Mac App Store分发。",
+    "researchFocus": "桌面网络调试、授权及版本迁移",
+    "answerFirst": "Surge Mac是面向macOS的网络配置与连接管理软件档案。本文重点研究桌面网络调试、授权及版本迁移，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方网站提供Mac版本发布说明，官方购买FAQ明确Mac版并非Mac App Store分发。",
+    "cores": [],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "Surge Mac下载与使用指南：桌面网络调试、授权及版本迁移",
+    "seoH1": "Surge Mac客户端详解：桌面网络调试、授权及版本迁移、安装条件与常见问题",
+    "seoDescription": "了解Surge Mac的官方入口、桌面网络调试、授权及版本迁移、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#surge-mac",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "sing-box-macos",
+    "order": 22,
+    "name": "sing-box for macOS",
+    "platforms": [
+      "macOS"
+    ],
+    "officialUrl": "https://sing-box.sagernet.org/clients/apple/",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "官方Apple平台文档列出SFM，具体安装方式与CPU架构以官方文档和发布资产为准。",
+    "researchFocus": "Apple原生配置与独立安装包",
+    "answerFirst": "sing-box for macOS是面向macOS的网络配置与连接管理软件档案。本文重点研究Apple原生配置与独立安装包，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。官方Apple平台文档列出SFM，具体安装方式与CPU架构以官方文档和发布资产为准。",
+    "cores": [],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "sing-box for macOS下载与使用指南：Apple原生配置与独立安装包",
+    "seoH1": "sing-box for macOS客户端详解：Apple原生配置与独立安装包、安装条件与常见问题",
+    "seoDescription": "了解sing-box for macOS的官方入口、Apple原生配置与独立安装包、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#sing-box-macos",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "v2raya",
+    "order": 23,
+    "name": "v2rayA",
+    "platforms": [
+      "Linux",
+      "部分路由与网关（原资料）；项目亦列Windows",
+      "macOS"
+    ],
+    "officialUrl": "https://github.com/v2rayA/v2rayA",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "项目说明为Web客户端，涉及Xray系核心及Linux、Windows、macOS；各平台透明代理能力需按文档确认。",
+    "researchFocus": "Web管理、Linux主机及透明代理",
+    "answerFirst": "v2rayA是面向Linux、部分路由与网关（原资料）；项目亦列Windows、macOS的网络配置与连接管理软件档案。本文重点研究Web管理、Linux主机及透明代理，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为Web客户端，涉及Xray系核心及Linux、Windows、macOS；各平台透明代理能力需按文档确认。",
+    "cores": [
+      "Xray"
+    ],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "v2rayA下载与使用指南：Web管理、Linux主机及透明代理",
+    "seoH1": "v2rayA客户端详解：Web管理、Linux主机及透明代理、安装条件与常见问题",
+    "seoDescription": "了解v2rayA的官方入口、Web管理、Linux主机及透明代理、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#v2raya",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "sing-box-desktop",
+    "order": 24,
+    "name": "sing-box for Desktop",
+    "platforms": [
+      "Linux（原资料）；官方目录另列Windows"
+    ],
+    "officialUrl": "https://sing-box.sagernet.org/clients/",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "本次官方图形客户端目录已明确列出Windows及Linux的Desktop入口。",
+    "researchFocus": "官方桌面客户端与核心程序区分",
+    "answerFirst": "sing-box for Desktop是面向Linux（原资料）；官方目录另列Windows的网络配置与连接管理软件档案。本文重点研究官方桌面客户端与核心程序区分，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。本次官方图形客户端目录已明确列出Windows及Linux的Desktop入口。",
+    "cores": [],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "sing-box for Desktop下载与使用指南：官方桌面客户端与核心程序区分",
+    "seoH1": "sing-box for Desktop客户端详解：官方桌面客户端与核心程序区分、安装条件与常见问题",
+    "seoDescription": "了解sing-box for Desktop的官方入口、官方桌面客户端与核心程序区分、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#sing-box-desktop",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "openclash",
+    "order": 25,
+    "name": "OpenClash",
+    "platforms": [
+      "OpenWrt"
+    ],
+    "officialUrl": "https://github.com/vernesong/OpenClash",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "项目说明为OpenWrt的Clash客户端；原资料记录Mihomo/Clash规则代理及透明代理。",
+    "researchFocus": "路由器规则代理与依赖核查",
+    "answerFirst": "OpenClash是面向OpenWrt的网络配置与连接管理软件档案。本文重点研究路由器规则代理与依赖核查，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为OpenWrt的Clash客户端；原资料记录Mihomo/Clash规则代理及透明代理。",
+    "cores": [
+      "Mihomo",
+      "Clash"
+    ],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "OpenClash下载与使用指南：路由器规则代理与依赖核查",
+    "seoH1": "OpenClash客户端详解：路由器规则代理与依赖核查、安装条件与常见问题",
+    "seoDescription": "了解OpenClash的官方入口、路由器规则代理与依赖核查、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#openclash",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "passwall2",
+    "order": 26,
+    "name": "PassWall2",
+    "platforms": [
+      "OpenWrt"
+    ],
+    "officialUrl": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "项目说明为OpenWrt LuCI代理应用；原资料记录Xray、sing-box及访问控制。",
+    "researchFocus": "LuCI、多核心及访问控制",
+    "answerFirst": "PassWall2是面向OpenWrt的网络配置与连接管理软件档案。本文重点研究LuCI、多核心及访问控制，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明为OpenWrt LuCI代理应用；原资料记录Xray、sing-box及访问控制。",
+    "cores": [
+      "Xray",
+      "sing-box"
+    ],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "PassWall2下载与使用指南：LuCI、多核心及访问控制",
+    "seoH1": "PassWall2客户端详解：LuCI、多核心及访问控制、安装条件与常见问题",
+    "seoDescription": "了解PassWall2的官方入口、LuCI、多核心及访问控制、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#passwall2",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "nikki",
+    "order": 27,
+    "name": "Nikki",
+    "platforms": [
+      "OpenWrt"
+    ],
+    "officialUrl": "https://github.com/nikkinikki-org/OpenWrt-nikki",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "本次项目README列出OpenWrt不低于24.10、Linux内核不低于5.13及firewall4。",
+    "researchFocus": "Mihomo透明代理与固件前置条件",
+    "answerFirst": "Nikki是面向OpenWrt的网络配置与连接管理软件档案。本文重点研究Mihomo透明代理与固件前置条件，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。本次项目README列出OpenWrt不低于24.10、Linux内核不低于5.13及firewall4。",
+    "cores": [
+      "Mihomo"
+    ],
+    "protocols": [
+      "HTTP"
+    ],
+    "seoTitle": "Nikki下载与使用指南：Mihomo透明代理与固件前置条件",
+    "seoH1": "Nikki客户端详解：Mihomo透明代理与固件前置条件、安装条件与常见问题",
+    "seoDescription": "了解Nikki的官方入口、Mihomo透明代理与固件前置条件、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#nikki",
+    "maintenanceStatus": "active_source_checked"
+  },
+  {
+    "clientId": "homeproxy",
+    "order": 28,
+    "name": "HomeProxy",
+    "platforms": [
+      "OpenWrt/ImmortalWrt环境（具体固件需核实）"
+    ],
+    "officialUrl": "https://github.com/immortalwrt/homeproxy",
+    "checkedAt": "2026-12-09",
+    "checkedNote": "2026-12-09；入口已查阅，具体安装包与授权条件待发布前核验。",
+    "summary": "项目说明定位ImmortalWrt，明确ARM64/AMD64；不能将其描述为适配全部OpenWrt设备。",
+    "researchFocus": "sing-box路由代理、固件与架构",
+    "answerFirst": "HomeProxy是面向OpenWrt/ImmortalWrt环境（具体固件需核实）的网络配置与连接管理软件档案。本文重点研究sing-box路由代理、固件与架构，并将软件功能与机场服务、实际套餐权益、订阅格式和具体版本条件分别说明。项目说明定位ImmortalWrt，明确ARM64/AMD64；不能将其描述为适配全部OpenWrt设备。",
+    "cores": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Shadowsocks",
+      "SSR",
+      "Trojan",
+      "Hysteria",
+      "SOCKS",
+      "HTTP"
+    ],
+    "seoTitle": "HomeProxy下载与使用指南：sing-box路由代理、固件与架构",
+    "seoH1": "HomeProxy客户端详解：sing-box路由代理、固件与架构、安装条件与常见问题",
+    "seoDescription": "了解HomeProxy的官方入口、sing-box路由代理、固件与架构、支持平台、配置兼容性、安装前检查及故障排查，区分软件功能与机场订阅服务，依据官方资料核对版本。",
+    "canonicalUrl": "/clients/",
+    "anchor": "#homeproxy",
+    "maintenanceStatus": "active_source_checked"
+  }
+]

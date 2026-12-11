@@ -1,0 +1,39 @@
+# 查机场 ChaJichang — Apache 开发预览阶段配置 (indexable: false)
+# 未经用户授权正式上线前，保持 noindex 与访问控制保护
+
+DirectoryIndex index.html
+Options -Indexes
+ErrorDocument 404 /404.html
+
+# 开发阶段强制全站 noindex, nofollow
+<IfModule mod_headers.c>
+  Header always set X-Robots-Tag "noindex, nofollow"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
+
+# 可选：启用 Apache Basic Auth 保护开发预览环境（取消下方注释并配置真实 htpasswd 路径）
+# AuthType Basic
+# AuthName "ChaJichang Preview Restricted"
+# AuthUserFile /etc/apache2/.htpasswd-chajichang
+# Require valid-user
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # /brands/ 重定向至规范品牌档案页 /archive/
+  RewriteRule ^brands/?$ /archive/ [R=301,L]
+
+  # cleanUrls 静态目录/HTML映射（不作无差别 SPA 回退，未知路径交由 404.html）
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.+?)/?$ $1.html [L]
+</IfModule>
+
+<IfModule mod_mime.c>
+  AddType image/svg+xml .svg
+  AddType application/wasm .wasm
+  AddType application/octet-stream .pf_meta .pf_fragment .pf_index
+</IfModule>

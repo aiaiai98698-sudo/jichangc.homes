@@ -1,0 +1,21 @@
+{
+  "generatedAt": "2026-12-11",
+  "brandsCount": 34,
+  "commercialRecommendedCount": 15,
+  "otherListedCount": 19,
+  "rawPriceTableRows": 231,
+  "totalStructuredPlans": 243,
+  "clientsCount": 28,
+  "aiToolsCount": 45,
+  "resourcesCount": 48,
+  "shortDramaToolsCount": 40,
+  "rawTotalEntities": 195,
+  "deduplicatedSharedEntities": 17,
+  "uniqueTotalEntities": 178,
+  "brandFactsCount": 374,
+  "evidenceImagesCount": 23,
+  "candidateKeywordsCount": 2748,
+  "questionsCount": 707,
+  "conflictsCount": 14,
+  "changeRecordsCount": 5
+}

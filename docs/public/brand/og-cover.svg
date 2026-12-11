@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none">
+  <rect width="1200" height="630" fill="#F7FAF9"/>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#DCE5E1" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grid)" opacity="0.65"/>
+  <rect x="64" y="64" width="1072" height="502" rx="20" fill="#FFFFFF" stroke="#DCE5E1" stroke-width="2"/>
+  <rect x="96" y="104" width="76" height="76" rx="16" fill="#174C48"/>
+  <path d="M148 126A18 18 0 1 0 148 158" stroke="#F7FAF9" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="151" cy="126" r="4" fill="#8FE3C8"/>
+  <circle cx="151" cy="158" r="4" fill="#8FE3C8"/>
+  <line x1="134" y1="142" x2="154" y2="142" stroke="#8FE3C8" stroke-width="3" stroke-linecap="round"/>
+  <text x="192" y="138" fill="#174C48" font-family="system-ui, sans-serif" font-size="40" font-weight="700">查机场 ChaJichang</text>
+  <text x="192" y="172" fill="#538B7B" font-family="ui-monospace, monospace" font-size="20" font-weight="600">C-INSIGHT · ARCHIVE INTELLIGENCE · jichangc.homes</text>
+  <text x="96" y="268" fill="#213431" font-family="system-ui, sans-serif" font-size="46" font-weight="700">查清每一项，连接更明白</text>
+  <text x="96" y="324" fill="#50645F" font-family="system-ui, sans-serif" font-size="26">中文机场品牌查询、套餐价格核对、事实来源追溯与客户端研究门户</text>
+  <rect x="96" y="388" width="236" height="110" rx="12" fill="#E7F0ED" stroke="#DCE5E1"/>
+  <text x="120" y="432" fill="#174C48" font-family="ui-monospace, monospace" font-size="34" font-weight="700">34 品牌</text>
+  <text x="120" y="468" fill="#50645F" font-family="system-ui, sans-serif" font-size="18">C-Archive 全品牌数字档案</text>
+  <rect x="356" y="388" width="236" height="110" rx="12" fill="#E7F0ED" stroke="#DCE5E1"/>
+  <text x="380" y="432" fill="#174C48" font-family="ui-monospace, monospace" font-size="34" font-weight="700">374 事实</text>
+  <text x="380" y="468" fill="#50645F" font-family="system-ui, sans-serif" font-size="18">C-Trace 来源与状态追溯</text>
+  <rect x="616" y="388" width="236" height="110" rx="12" fill="#E7F0ED" stroke="#DCE5E1"/>
+  <text x="640" y="432" fill="#174C48" font-family="ui-monospace, monospace" font-size="34" font-weight="700">231 价表</text>
+  <text x="640" y="468" fill="#50645F" font-family="system-ui, sans-serif" font-size="18">C-Timeline 周期与历史快照</text>
+  <rect x="876" y="388" width="228" height="110" rx="12" fill="#101827"/>
+  <text x="900" y="432" fill="#8FE3C8" font-family="ui-monospace, monospace" font-size="34" font-weight="700">195 实体</text>
+  <text x="900" y="468" fill="#B3C0D1" font-family="system-ui, sans-serif" font-size="18">客户端 · AI · 短剧 · 资源</text>
+</svg>

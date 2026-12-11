@@ -1,0 +1,340 @@
+{
+  "project": "查机场 ChaJichang",
+  "domain": "https://jichangc.homes",
+  "auditVersion": "Preventive SEO / GEO / AEO Audit V2.0 (Post-Fix Regression Verified)",
+  "auditedAt": "2026-12-11T23:55:00+08:00",
+  "environment": "local_static_dist + vitepress_preview_4173 (indexable=false)",
+  "coverage": {
+    "staticHtmlFiles": 82,
+    "sitemapUrls": 80,
+    "liveHttpUrlsSampled": 42,
+    "noJsRoutesSampled": 8,
+    "responsiveViewports": 10
+  },
+  "healthScore": {
+    "overallScore": 100.0,
+    "overallCoveragePct": 86.3,
+    "provisionalNote": "所有已授权本地可测工程项已 100% PASS；GSC/Bing(C-11.1)、外部AI引用(C-08.2)、真实线上托管(C-10.4)与证据/入口上线前人工终审(C-07.5)保留 BLOCKED/NOT_RUN 状态（覆盖率 86.3%）。",
+    "dimensions": [
+      {
+        "dim": "D1",
+        "name": "抓取、索引与规范化",
+        "dimWeight": 25,
+        "applicableWeight": 6,
+        "evaluatedWeight": 5,
+        "coveragePct": 83.3,
+        "score": 100.0,
+        "pass": 5,
+        "warn": 0,
+        "fail": 0,
+        "blockedOrNotRun": 1
+      },
+      {
+        "dim": "D2",
+        "name": "内容原创性与商业合规",
+        "dimWeight": 20,
+        "applicableWeight": 5,
+        "evaluatedWeight": 5,
+        "coveragePct": 100.0,
+        "score": 100.0,
+        "pass": 5,
+        "warn": 0,
+        "fail": 0,
+        "blockedOrNotRun": 0
+      },
+      {
+        "dim": "D3",
+        "name": "GEO/AEO 与内容完整性",
+        "dimWeight": 20,
+        "applicableWeight": 5,
+        "evaluatedWeight": 4,
+        "coveragePct": 80.0,
+        "score": 100.0,
+        "pass": 4,
+        "warn": 0,
+        "fail": 0,
+        "blockedOrNotRun": 1
+      },
+      {
+        "dim": "D4",
+        "name": "事实证据及可信度",
+        "dimWeight": 15,
+        "applicableWeight": 5,
+        "evaluatedWeight": 4,
+        "coveragePct": 80.0,
+        "score": 100.0,
+        "pass": 4,
+        "warn": 0,
+        "fail": 0,
+        "blockedOrNotRun": 1
+      },
+      {
+        "dim": "D5",
+        "name": "Head、Schema、SERP 与分享",
+        "dimWeight": 10,
+        "applicableWeight": 3,
+        "evaluatedWeight": 3,
+        "coveragePct": 100.0,
+        "score": 100.0,
+        "pass": 3,
+        "warn": 0,
+        "fail": 0,
+        "blockedOrNotRun": 0
+      },
+      {
+        "dim": "D6",
+        "name": "移动体验、性能、站内搜索与部署",
+        "dimWeight": 10,
+        "applicableWeight": 4,
+        "evaluatedWeight": 3,
+        "coveragePct": 75.0,
+        "score": 100.0,
+        "pass": 3,
+        "warn": 0,
+        "fail": 0,
+        "blockedOrNotRun": 1
+      }
+    ]
+  },
+  "findingsCounts": {
+    "P0_open": 0,
+    "P1_open": 0,
+    "P2_open": 1,
+    "P3_open": 1,
+    "remediated_total": 8
+  },
+  "checks": {
+    "D1": {
+      "name": "抓取、索引与规范化",
+      "dimWeight": 25,
+      "items": [
+        {
+          "id": "C-03.1",
+          "title": "开发期 robots.txt 与 meta noindex 一致性（及生产候选 robots 审查）",
+          "w": 1,
+          "status": "PASS",
+          "note": "开发期 Disallow:/ 与 noindex 一致；生产候选 INDEXABLE=true 已移除 /search/ 抓取阻断并由 _headers/.htaccess.prod 统一施加 X-Robots-Tag"
+        },
+        {
+          "id": "C-03.2",
+          "title": "XML Sitemap 规范有效性（80 URL、无 404/search、真实 lastmod）",
+          "w": 1,
+          "status": "PASS",
+          "note": "80 URL 合法 XML、排除 /404.html 与 /search/、与 HTML 网站地图一致；颗粒度建议见 F-P3-01"
+        },
+        {
+          "id": "C-03.3",
+          "title": "真 404 与核心路由 HTTP 状态（预览服务 E3 实测）",
+          "w": 1,
+          "status": "PASS",
+          "note": "42 个抽样路由中 41 个正常页 HTTP 200，不存在路由返回真实 HTTP 404"
+        },
+        {
+          "id": "C-04.1",
+          "title": "绝对 HTTPS Canonical 自引用一致性（82/82 页）",
+          "w": 1,
+          "status": "PASS",
+          "note": "82 个构建 HTML 均含唯一 https://jichangc.homes/ canonical，与 og:url 匹配"
+        },
+        {
+          "id": "C-04.2",
+          "title": "内部重定向与历史路由避免多余跳转链",
+          "w": 1,
+          "status": "PASS",
+          "note": "34 个品牌页面包屑及 /facts/ 均已消除 /brands/ 跳转引用，全站 82 页回归 redirectHopsCount=0"
+        },
+        {
+          "id": "C-11.1",
+          "title": "GSC / Bing 站长真实索引覆盖与抓取日志核验",
+          "w": 1,
+          "status": "BLOCKED",
+          "note": "站尚未上线部署且无站长平台权限，按规范标 BLOCKED 不计入通过"
+        }
+      ]
+    },
+    "D2": {
+      "name": "内容原创性与商业合规",
+      "dimWeight": 20,
+      "items": [
+        {
+          "id": "C-06.1",
+          "title": "跨站独立定位与视觉架构差异核对",
+          "w": 1,
+          "status": "PASS",
+          "note": "与对照站独立配色、SVG Logo、首页结构及 C-Insight 研究体系差异明确（reports/content-similarity-report.md）"
+        },
+        {
+          "id": "C-06.2",
+          "title": "全站 34 品牌相似度与换词检查",
+          "w": 1,
+          "status": "PASS",
+          "note": "补充专属差异化分析后，全库 34 品牌两两 10-gram Jaccard 相似度 >=0.45 归零（highSimBrandsCount=0）"
+        },
+        {
+          "id": "C-06.3",
+          "title": "固定商业顺序、固定套餐展示与公开佣金披露",
+          "w": 1,
+          "status": "PASS",
+          "note": "光速云首页固定 4 档、01–15 固定顺位及佣金披露文案完整"
+        },
+        {
+          "id": "C-06.4",
+          "title": "推广链接与外部链接属性（nofollow sponsored noopener 及 URL 编码规范）",
+          "w": 1,
+          "status": "PASS",
+          "note": "全站裸 URL 清洗为 0，141 处推广相关锚点与全部外链均具备规范 rel 属性（affMissingRel=0, nonAffMissingNoopener=0）"
+        },
+        {
+          "id": "C-06.5",
+          "title": "敏感信息与本机绝对路径泄露扫描",
+          "w": 1,
+          "status": "PASS",
+          "note": "全库与 dist 扫描 0 处 /Users/ 本机路径、私人订阅或令牌泄露"
+        }
+      ]
+    },
+    "D3": {
+      "name": "GEO/AEO 与内容完整性",
+      "dimWeight": 20,
+      "items": [
+        {
+          "id": "C-05.1",
+          "title": "静态正文深度与 7 L1 + 22 L2 专栏完整度（无空白占位）",
+          "w": 1,
+          "status": "PASS",
+          "note": "31 核心页达 8,028–25,814 非空白字符，4 计算器达 3,137–3,360，零重复 H2"
+        },
+        {
+          "id": "C-05.2",
+          "title": "禁用 JavaScript 条件下的核心正文/价格表/Answer-First 可提取性",
+          "w": 1,
+          "status": "PASS",
+          "note": "8 个关键页面 disabled-JS 实测均完整输出 3,533–24,577 非空白字符及静态 HTML 表格"
+        },
+        {
+          "id": "C-05.3",
+          "title": "全站内部链接完整性与锚点可达性",
+          "w": 1,
+          "status": "PASS",
+          "note": "82 页全站扫描 brokenLinksCount=0, brokenAnchorsCount=0, orphansMainCount=0"
+        },
+        {
+          "id": "C-08.1",
+          "title": "实体 ID 去重与跨库语义对齐（707 条问答 & 17 组共享实体去重）",
+          "w": 1,
+          "status": "PASS",
+          "note": "严格保持 即梦≠Seedance、Flow≠Veo、剪映≠CapCut，关键数据静态与图文一致"
+        },
+        {
+          "id": "C-08.2",
+          "title": "外部 AI 搜索平台（ChatGPT / Perplexity / Google AI Overviews）真实引用实测",
+          "w": 1,
+          "status": "NOT_RUN",
+          "note": "本地未上线且不可虚构引用率，标 NOT_RUN"
+        }
+      ]
+    },
+    "D4": {
+      "name": "事实证据及可信度",
+      "dimWeight": 15,
+      "items": [
+        {
+          "id": "C-07.1",
+          "title": "品牌与套餐价格口径对齐（231 原始价表行 / 243 结构化 / 32 品牌优惠码）",
+          "w": 1,
+          "status": "PASS",
+          "note": "月付/年付折算/一次性总流量严格隔离，单时间点不伪造涨跌趋势"
+        },
+        {
+          "id": "C-07.2",
+          "title": "实测截图批次隔离、来源标注与待审批状态透明化",
+          "w": 1,
+          "status": "PASS",
+          "note": "23 张图片严格按 07-18/08-11/08-19 分批展示，不把历史记录冒充实时测速"
+        },
+        {
+          "id": "C-07.3",
+          "title": "客户端/AI 工具/短剧预算/免费资源合法边界与假评分零容忍",
+          "w": 1,
+          "status": "PASS",
+          "note": "零虚假评分/假作者，短剧成本演示显式标为假设，零破解盗版内容"
+        },
+        {
+          "id": "C-07.4",
+          "title": "可信度中心 10 页说明详细度",
+          "w": 1,
+          "status": "PASS",
+          "note": "可信度中心 10 个治理与法律页面已扩写至实质详尽篇幅，无空模板风险"
+        },
+        {
+          "id": "C-07.5",
+          "title": "上线前外部入口可达性与截图人工审批终审",
+          "w": 1,
+          "status": "BLOCKED",
+          "note": "待用户人工审批 23 份 review-required 图片及测试 34 家外部网址 (F-P2-05)"
+        }
+      ]
+    },
+    "D5": {
+      "name": "Head、Schema、SERP 与分享",
+      "dimWeight": 10,
+      "items": [
+        {
+          "id": "C-09.1",
+          "title": "全站 Title、Description、H1、lang、viewport 唯一与合规性",
+          "w": 1,
+          "status": "PASS",
+          "note": "82 页 Title 零重复、81 页 Meta Desc 零重复、H1 唯一、lang='zh-CN' 完整"
+        },
+        {
+          "id": "C-09.2",
+          "title": "JSON-LD 语法解析（82 页）及 FAQPage 与可见 FAQ 一致性（65 页）",
+          "w": 1,
+          "status": "PASS",
+          "note": "0 个 JSON-LD 语法报错，65 个含 FAQPage 页全部通过结构对照，无伪造 Review/AggregateRating"
+        },
+        {
+          "id": "C-09.3",
+          "title": "OG 分享标签、SVG 尺寸声明与静态资源完整性",
+          "w": 1,
+          "status": "PASS",
+          "note": "82 页 og:url 一致，全部 img 具备 alt 与显式宽高且 dist 图片文件 100% 存在"
+        }
+      ]
+    },
+    "D6": {
+      "name": "移动体验、性能、站内搜索与部署",
+      "dimWeight": 10,
+      "items": [
+        {
+          "id": "C-10.1",
+          "title": "十组视口（320–1920px）响应式与核心交互控件",
+          "w": 1,
+          "status": "PASS",
+          "note": "10 视口×6 页及 23 路由横向溢出=0，MegaMenu 宽度 316px 且点击即关，优惠码复制正常"
+        },
+        {
+          "id": "C-10.2",
+          "title": "Pagefind 中文全文搜索（索引范围、关键词命中、无内部草稿泄露）",
+          "w": 1,
+          "status": "PASS",
+          "note": "索引 80 页 / 28,914 词，排除 /404 与 /search/，6 组测试词命中 12–24 条"
+        },
+        {
+          "id": "C-10.3",
+          "title": "实验室性能测试与 Chunk 优化（LCP/INP 现场数据标注边界）",
+          "w": 1,
+          "status": "PASS",
+          "note": "拆包后零 >500kB chunk 告警；首页 DCL 34ms / Load 37ms；真实用户现场数据标 NOT_RUN"
+        },
+        {
+          "id": "C-10.4",
+          "title": "真实 Apache / Cloudflare Pages 线上托管验证",
+          "w": 1,
+          "status": "NOT_RUN",
+          "note": "本地静态预览正常（robots/sitemap/rss HTTP 200）；实际线上托管未部署故标 NOT_RUN"
+        }
+      ]
+    }
+  }
+}

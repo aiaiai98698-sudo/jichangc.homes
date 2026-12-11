@@ -1,0 +1,1303 @@
+{
+  "dist": "docs/.vitepress/dist",
+  "indexable": true,
+  "htmlFiles": 82,
+  "sitemapUrls": 80,
+  "blockersCount": 0,
+  "warningsCount": 0,
+  "blockers": [],
+  "warnings": [],
+  "validations": [
+    {
+      "route": "/404.html",
+      "file": "404.html",
+      "expectedIndexable": false,
+      "robotsMeta": "noindex, nofollow",
+      "canonical": "https://jichangc.homes/404.html",
+      "h1Count": 0,
+      "dupH2": false,
+      "schemaTypes": [],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/about/",
+      "file": "about/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/about/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/ai/",
+      "file": "ai/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/ai/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/ai/short-drama/cost/",
+      "file": "ai/short-drama/cost/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/ai/short-drama/cost/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "WebApplication",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/ai/short-drama/",
+      "file": "ai/short-drama/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/ai/short-drama/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/archive/",
+      "file": "archive/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/archive/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/breezenet/",
+      "file": "brands/breezenet/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/breezenet/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/civetnet/",
+      "file": "brands/civetnet/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/civetnet/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/dalaoyun/",
+      "file": "brands/dalaoyun/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/dalaoyun/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/edgenova/",
+      "file": "brands/edgenova/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/edgenova/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/ermaoyun/",
+      "file": "brands/ermaoyun/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/ermaoyun/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/firefly/",
+      "file": "brands/firefly/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/firefly/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/flashleap/",
+      "file": "brands/flashleap/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/flashleap/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/flycat/",
+      "file": "brands/flycat/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/flycat/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/globalcloud/",
+      "file": "brands/globalcloud/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/globalcloud/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/guangnianti/",
+      "file": "brands/guangnianti/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/guangnianti/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/guangsuyun/",
+      "file": "brands/guangsuyun/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/guangsuyun/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/huanqiuti/",
+      "file": "brands/huanqiuti/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/huanqiuti/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/invisible/",
+      "file": "brands/invisible/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/invisible/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/jilianyun/",
+      "file": "brands/jilianyun/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/jilianyun/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/kexinyun/",
+      "file": "brands/kexinyun/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/kexinyun/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/kuaili/",
+      "file": "brands/kuaili/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/kuaili/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/lingdongcloud/",
+      "file": "brands/lingdongcloud/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/lingdongcloud/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/liulianyun/",
+      "file": "brands/liulianyun/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/liulianyun/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/roxi/",
+      "file": "brands/roxi/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/roxi/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/shandianshu/",
+      "file": "brands/shandianshu/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/shandianshu/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/shenxing/",
+      "file": "brands/shenxing/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/shenxing/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/sogoyun/",
+      "file": "brands/sogoyun/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/sogoyun/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/speedworld/",
+      "file": "brands/speedworld/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/speedworld/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/tiziyun/",
+      "file": "brands/tiziyun/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/tiziyun/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/twilight/",
+      "file": "brands/twilight/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/twilight/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/u1s1/",
+      "file": "brands/u1s1/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/u1s1/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/wavenet/",
+      "file": "brands/wavenet/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/wavenet/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/weitu/",
+      "file": "brands/weitu/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/weitu/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/worryfree/",
+      "file": "brands/worryfree/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/worryfree/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/xiaoming-cloud/",
+      "file": "brands/xiaoming-cloud/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/xiaoming-cloud/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/xingdaomeng/",
+      "file": "brands/xingdaomeng/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/xingdaomeng/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/yifanyun/",
+      "file": "brands/yifanyun/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/yifanyun/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/yunjiexian/",
+      "file": "brands/yunjiexian/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/yunjiexian/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/brands/yuzoucloud/",
+      "file": "brands/yuzoucloud/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/brands/yuzoucloud/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/changelog/",
+      "file": "changelog/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/changelog/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/check/",
+      "file": "check/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/check/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "WebApplication",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/clients/",
+      "file": "clients/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/clients/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/compare/",
+      "file": "compare/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/compare/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "WebApplication",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/compatibility/",
+      "file": "compatibility/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/compatibility/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "TechArticle",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/contact/",
+      "file": "contact/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/contact/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/corrections/",
+      "file": "corrections/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/corrections/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/diagnostics/",
+      "file": "diagnostics/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/diagnostics/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "TechArticle",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/disclaimer/",
+      "file": "disclaimer/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/disclaimer/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/disclosure/",
+      "file": "disclosure/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/disclosure/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/editorial-policy/",
+      "file": "editorial-policy/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/editorial-policy/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/evidence/",
+      "file": "evidence/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/evidence/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/facts/",
+      "file": "facts/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/facts/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Dataset",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/guides/",
+      "file": "guides/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/guides/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "TechArticle",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/",
+      "file": "index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/intel/",
+      "file": "intel/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/intel/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/knowledge/",
+      "file": "knowledge/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/knowledge/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/lab/",
+      "file": "lab/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/lab/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Dataset",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/methodology/",
+      "file": "methodology/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/methodology/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/network/iepl-iplc/",
+      "file": "network/iepl-iplc/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/network/iepl-iplc/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "TechArticle",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/network/",
+      "file": "network/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/network/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "TechArticle",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/offers/",
+      "file": "offers/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/offers/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/prices/history/",
+      "file": "prices/history/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/prices/history/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Dataset",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/prices/",
+      "file": "prices/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/prices/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Dataset",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/prices/one-time/",
+      "file": "prices/one-time/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/prices/one-time/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/prices/ranking/",
+      "file": "prices/ranking/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/prices/ranking/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/prices/yearly/",
+      "file": "prices/yearly/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/prices/yearly/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/privacy/",
+      "file": "privacy/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/privacy/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/recommend/",
+      "file": "recommend/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/recommend/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/recommend/ranking/",
+      "file": "recommend/ranking/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/recommend/ranking/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/research/",
+      "file": "research/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/research/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/resources/",
+      "file": "resources/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/resources/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/reviews/",
+      "file": "reviews/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/reviews/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/scenarios/",
+      "file": "scenarios/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/scenarios/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/search/",
+      "file": "search/index.html",
+      "expectedIndexable": false,
+      "robotsMeta": "noindex, nofollow",
+      "canonical": "https://jichangc.homes/search/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/sitemap/",
+      "file": "sitemap/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/sitemap/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "CollectionPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/terms/",
+      "file": "terms/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/terms/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Article"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/timeline/",
+      "file": "timeline/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/timeline/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "Dataset",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/tools/budget/",
+      "file": "tools/budget/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/tools/budget/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "WebApplication"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/tools/cost/",
+      "file": "tools/cost/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/tools/cost/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "WebApplication"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/tools/",
+      "file": "tools/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/tools/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "WebApplication",
+        "FAQPage"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    },
+    {
+      "route": "/tools/traffic/",
+      "file": "tools/traffic/index.html",
+      "expectedIndexable": true,
+      "robotsMeta": "index, follow",
+      "canonical": "https://jichangc.homes/tools/traffic/",
+      "h1Count": 1,
+      "dupH2": false,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "WebApplication"
+      ],
+      "jsonldOk": true,
+      "status": "PASS"
+    }
+  ]
+}

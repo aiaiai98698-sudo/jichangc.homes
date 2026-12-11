@@ -1,0 +1,463 @@
+{
+  "previewUrl": "http://127.0.0.1:54422",
+  "viewportsTested": [
+    {
+      "viewport": "320x720",
+      "checks": [
+        {
+          "url": "/",
+          "overflow": false
+        },
+        {
+          "url": "/brands/guangsuyun/",
+          "overflow": false
+        },
+        {
+          "url": "/archive/",
+          "overflow": false
+        },
+        {
+          "url": "/facts/",
+          "overflow": false
+        },
+        {
+          "url": "/compare/",
+          "overflow": false
+        },
+        {
+          "url": "/ai/short-drama/",
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "viewport": "375x812",
+      "checks": [
+        {
+          "url": "/",
+          "overflow": false
+        },
+        {
+          "url": "/brands/guangsuyun/",
+          "overflow": false
+        },
+        {
+          "url": "/archive/",
+          "overflow": false
+        },
+        {
+          "url": "/facts/",
+          "overflow": false
+        },
+        {
+          "url": "/compare/",
+          "overflow": false
+        },
+        {
+          "url": "/ai/short-drama/",
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "viewport": "390x844",
+      "checks": [
+        {
+          "url": "/",
+          "overflow": false
+        },
+        {
+          "url": "/brands/guangsuyun/",
+          "overflow": false
+        },
+        {
+          "url": "/archive/",
+          "overflow": false
+        },
+        {
+          "url": "/facts/",
+          "overflow": false
+        },
+        {
+          "url": "/compare/",
+          "overflow": false
+        },
+        {
+          "url": "/ai/short-drama/",
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "viewport": "430x932",
+      "checks": [
+        {
+          "url": "/",
+          "overflow": false
+        },
+        {
+          "url": "/brands/guangsuyun/",
+          "overflow": false
+        },
+        {
+          "url": "/archive/",
+          "overflow": false
+        },
+        {
+          "url": "/facts/",
+          "overflow": false
+        },
+        {
+          "url": "/compare/",
+          "overflow": false
+        },
+        {
+          "url": "/ai/short-drama/",
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "viewport": "768x1024",
+      "checks": [
+        {
+          "url": "/",
+          "overflow": false
+        },
+        {
+          "url": "/brands/guangsuyun/",
+          "overflow": false
+        },
+        {
+          "url": "/archive/",
+          "overflow": false
+        },
+        {
+          "url": "/facts/",
+          "overflow": false
+        },
+        {
+          "url": "/compare/",
+          "overflow": false
+        },
+        {
+          "url": "/ai/short-drama/",
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "viewport": "820x1180",
+      "checks": [
+        {
+          "url": "/",
+          "overflow": false
+        },
+        {
+          "url": "/brands/guangsuyun/",
+          "overflow": false
+        },
+        {
+          "url": "/archive/",
+          "overflow": false
+        },
+        {
+          "url": "/facts/",
+          "overflow": false
+        },
+        {
+          "url": "/compare/",
+          "overflow": false
+        },
+        {
+          "url": "/ai/short-drama/",
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "viewport": "1024x768",
+      "checks": [
+        {
+          "url": "/",
+          "overflow": false
+        },
+        {
+          "url": "/brands/guangsuyun/",
+          "overflow": false
+        },
+        {
+          "url": "/archive/",
+          "overflow": false
+        },
+        {
+          "url": "/facts/",
+          "overflow": false
+        },
+        {
+          "url": "/compare/",
+          "overflow": false
+        },
+        {
+          "url": "/ai/short-drama/",
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "viewport": "1280x800",
+      "checks": [
+        {
+          "url": "/",
+          "overflow": false
+        },
+        {
+          "url": "/brands/guangsuyun/",
+          "overflow": false
+        },
+        {
+          "url": "/archive/",
+          "overflow": false
+        },
+        {
+          "url": "/facts/",
+          "overflow": false
+        },
+        {
+          "url": "/compare/",
+          "overflow": false
+        },
+        {
+          "url": "/ai/short-drama/",
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "viewport": "1440x900",
+      "checks": [
+        {
+          "url": "/",
+          "overflow": false
+        },
+        {
+          "url": "/brands/guangsuyun/",
+          "overflow": false
+        },
+        {
+          "url": "/archive/",
+          "overflow": false
+        },
+        {
+          "url": "/facts/",
+          "overflow": false
+        },
+        {
+          "url": "/compare/",
+          "overflow": false
+        },
+        {
+          "url": "/ai/short-drama/",
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "viewport": "1920x1080",
+      "checks": [
+        {
+          "url": "/",
+          "overflow": false
+        },
+        {
+          "url": "/brands/guangsuyun/",
+          "overflow": false
+        },
+        {
+          "url": "/archive/",
+          "overflow": false
+        },
+        {
+          "url": "/facts/",
+          "overflow": false
+        },
+        {
+          "url": "/compare/",
+          "overflow": false
+        },
+        {
+          "url": "/ai/short-drama/",
+          "overflow": false
+        }
+      ]
+    }
+  ],
+  "pagesChecked": [
+    {
+      "url": "/",
+      "status": 200,
+      "h1": "机场推荐与品牌查询：机场排行榜、套餐价格、线路协议及客户端指南"
+    },
+    {
+      "url": "/recommend/",
+      "status": 200,
+      "h1": "机场推荐与固定商业精选：15 家重点收录品牌核查指南 ​"
+    },
+    {
+      "url": "/archive/",
+      "status": 200,
+      "h1": "C-Archive 全品牌数字档案检索库（34 家品牌） ​"
+    },
+    {
+      "url": "/brands/guangsuyun/",
+      "status": 200,
+      "h1": "光速云机场品牌评测与购买指南：七档套餐、IEPL/IPLC与Clash订阅 ​"
+    },
+    {
+      "url": "/brands/roxi/",
+      "status": 200,
+      "h1": "Roxi机场品牌评测与购买指南：VIP/SVIP、免费套餐与设备权益 ​"
+    },
+    {
+      "url": "/prices/",
+      "status": 200,
+      "h1": "机场套餐与价格查询数据库：周期口径、名义流量与真实实付核对 ​"
+    },
+    {
+      "url": "/facts/",
+      "status": 200,
+      "h1": "C-Trace 品牌事实溯源与来源核验工作台 ​"
+    },
+    {
+      "url": "/evidence/",
+      "status": 200,
+      "h1": "原始节点测速与平台解锁截图证据中心（23 份） ​"
+    },
+    {
+      "url": "/timeline/",
+      "status": 200,
+      "h1": "C-Timeline 资料版本时间轴与版本差异比较 ​"
+    },
+    {
+      "url": "/check/",
+      "status": 200,
+      "h1": "C-Check 客户端、协议与套餐兼容性核查台 ​"
+    },
+    {
+      "url": "/compare/",
+      "status": 200,
+      "h1": "C-Compare 机场品牌事实横向比较工作台 ​"
+    },
+    {
+      "url": "/clients/",
+      "status": 200,
+      "h1": "全平台代理客户端大全（28 款）：官方项目入口、内核与平台条件 ​"
+    },
+    {
+      "url": "/network/",
+      "status": 200,
+      "h1": "网络技术与线路协议百科：看懂机场参数背后的真实含义 ​"
+    },
+    {
+      "url": "/diagnostics/",
+      "status": 200,
+      "h1": "机场故障诊断与常见问题解决中心（14 类故障全覆盖） ​"
+    },
+    {
+      "url": "/intel/",
+      "status": 200,
+      "h1": "C-Intel 公开情报与网络服务风险研究 ​"
+    },
+    {
+      "url": "/ai/",
+      "status": 200,
+      "h1": "通用 AI 工具知识中心（45 款工具）：官方入口、适用条件与限制核查 ​"
+    },
+    {
+      "url": "/ai/short-drama/",
+      "status": 200,
+      "h1": "AI 短剧与 AI 漫剧制作大全：40 款工具档案、九步工作流与合规指南 ​"
+    },
+    {
+      "url": "/ai/short-drama/cost/",
+      "status": 200,
+      "h1": "AI 短剧与 AI 漫剧制作预算计算器 ​"
+    },
+    {
+      "url": "/resources/",
+      "status": 200,
+      "h1": "免费资源分享中心（48 项）：合法入口、免费类型与许可核查 ​"
+    },
+    {
+      "url": "/tools/",
+      "status": 200,
+      "h1": "机场消费预算与流量成本计算工具集 ​"
+    },
+    {
+      "url": "/search/",
+      "status": 200,
+      "h1": "全站中文检索工作台 ​"
+    },
+    {
+      "url": "/about/",
+      "status": 200,
+      "h1": "关于查机场 ChaJichang：查清每一项，连接更明白 ​"
+    },
+    {
+      "url": "/non-existent-archive-page/",
+      "status": 404,
+      "h1": "未找到请求的档案或页面"
+    }
+  ],
+  "interactionsTested": [
+    {
+      "tool": "/tools/",
+      "output": "月付年度总预算：¥300.00公式：月付金额 × 12（假设连续 12 个月购买且价格不变）"
+    },
+    {
+      "tool": "/ai/short-drama/cost/",
+      "output": "项目估算总预算1800.00 元"
+    }
+  ],
+  "pagefindQueries": [
+    {
+      "term": "光速云",
+      "resultCount": 24
+    },
+    {
+      "term": "Roxi",
+      "resultCount": 24
+    },
+    {
+      "term": "99元年付",
+      "resultCount": 21
+    },
+    {
+      "term": "Clash",
+      "resultCount": 24
+    },
+    {
+      "term": "IEPL",
+      "resultCount": 24
+    },
+    {
+      "term": "AI短剧",
+      "resultCount": 14
+    }
+  ],
+  "errors": [],
+  "labPerformance": [
+    {
+      "url": "/",
+      "domContentLoadedMs": 74,
+      "loadEventMs": 80,
+      "fcpMs": null
+    },
+    {
+      "url": "/brands/guangsuyun/",
+      "domContentLoadedMs": 59,
+      "loadEventMs": 65,
+      "fcpMs": null
+    }
+  ]
+}

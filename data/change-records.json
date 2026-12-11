@@ -1,0 +1,57 @@
+[
+  {
+    "changeId": "chg-breezenet-01",
+    "entityId": "breezenet",
+    "brandName": "微风网络",
+    "attribute": "基础年付/月付价表修订",
+    "previousValue": "旧摘要口径",
+    "newValue": "详细价表 137元/年(100GB/月)、27元/月(200GB)",
+    "observedAt": "2026-12-09",
+    "sourceId": "src-v22-breezenet",
+    "changeReason": "V2.2以详细价表覆盖旧摘要并保留旧记录追溯"
+  },
+  {
+    "changeId": "chg-invisible-01",
+    "entityId": "invisible",
+    "brandName": "隐形人",
+    "attribute": "入门月付流量",
+    "previousValue": "旧摘要 100GB/月",
+    "newValue": "详细价表 24元/月 144GB/月",
+    "observedAt": "2026-12-09",
+    "sourceId": "src-v22-invisible",
+    "changeReason": "详细价表口径修正"
+  },
+  {
+    "changeId": "chg-civetnet-01",
+    "entityId": "civetnet",
+    "brandName": "灵猫网络",
+    "attribute": "入门月付价格与流量",
+    "previousValue": "旧摘要 19元档",
+    "newValue": "详细价表 25元/月 150GB/月",
+    "observedAt": "2026-12-09",
+    "sourceId": "src-v22-civetnet",
+    "changeReason": "详细价表核对更新，旧19元转入历史摘要"
+  },
+  {
+    "changeId": "chg-guangsuyun-01",
+    "entityId": "guangsuyun",
+    "brandName": "光速云",
+    "attribute": "套餐目录记录完整度",
+    "previousValue": "专项文档 4档（147/99/25/680）",
+    "newValue": "V2.2归档 7档（补充流光34/量子68/无界138）",
+    "observedAt": "2026-12-11",
+    "sourceId": "src-v22-guangsuyun",
+    "changeReason": "双原始资料交叉核对，保留4档首页主推+7档完整目录"
+  },
+  {
+    "changeId": "chg-flclash-01",
+    "entityId": "flclash",
+    "brandName": "FlClash",
+    "attribute": "官方GitHub仓库迁移",
+    "previousValue": "github.com/chen08209/FlClash",
+    "newValue": "github.com/concord-net/FlClash",
+    "observedAt": "2026-12-09",
+    "sourceId": "src-clients-v20",
+    "changeReason": "2026-12-09核验原仓库跳转至新地址"
+  }
+]

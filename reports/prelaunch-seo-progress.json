@@ -1,0 +1,55 @@
+{
+  "project": "查机场 ChaJichang",
+  "domain": "https://jichangc.homes",
+  "specVersion": "Pre-Launch SEO / GEO / AEO Infrastructure Initialization V6.0",
+  "stage": "awaiting-approval",
+  "updatedAt": "2026-12-11T23:59:00+08:00",
+  "environment": {
+    "framework": "VitePress 1.6.4 + Vue 3 + TypeScript",
+    "packageManager": "npm (Node >=20, .node-version=22)",
+    "buildCommand": "npm run build",
+    "outputDir": "docs/.vitepress/dist",
+    "defaultIndexable": false,
+    "hostingTargets": ["Apache (preferred)", "Cloudflare Pages (backup)"]
+  },
+  "baselines": {
+    "devPreview": {
+      "dist": "docs/.vitepress/dist",
+      "indexable": false,
+      "htmlFiles": 82,
+      "sitemapUrls": 80,
+      "blockers": 0,
+      "warnings": 0,
+      "status": "local-pass"
+    },
+    "isolatedProdCandidate": {
+      "dist": "scratch/prod-candidate-dist (isolated outside repo)",
+      "indexable": true,
+      "htmlFiles": 82,
+      "sitemapUrls": 80,
+      "blockers": 0,
+      "warnings": 0,
+      "status": "local-pass"
+    },
+    "browserResponsive": {
+      "viewportsTested": 10,
+      "pagesChecked": 23,
+      "errors": 0,
+      "pagefindIndexedPages": 80,
+      "pagefindIndexedWords": 30582,
+      "status": "local-pass"
+    }
+  },
+  "platforms": {
+    "googleSearchConsole": { "hook": "GOOGLE_SITE_VERIFICATION env", "status": "not-configured-pending-auth" },
+    "bingWebmasterTools": { "hook": "BING_SITE_VERIFICATION env + submit-indexnow.mjs", "status": "not-configured-pending-auth" },
+    "baiduZiyuan": { "hook": "BAIDU_SITE_VERIFICATION env", "status": "not-configured-pending-auth" },
+    "shenmaSm": { "hook": "SHENMA_SITE_VERIFICATION env (only emit if user sets token)", "status": "not-configured-pending-auth" }
+  },
+  "pendingHumanGates": [
+    "人工审批 23 张原始截图证据状态 (review-required -> approved)",
+    "人工抽检 34 家推广入口域名可达性与优惠码实际折扣条件",
+    "用户明确授权上线后切换 INDEXABLE=true 并启用 Apache/Cloudflare 正式部署",
+    "设置站长验证环境变量或 DNS TXT 后在官方后台完成验证与 Sitemap 提交"
+  ]
+}

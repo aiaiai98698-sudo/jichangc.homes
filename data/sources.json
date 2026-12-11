@@ -1,0 +1,90 @@
+[
+  {
+    "sourceId": "src-v22",
+    "title": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "version": "V2.2",
+    "date": "2026-12-09",
+    "scope": "34家机场品牌、231条含¥表行、816组候选词、204条问答",
+    "type": "archive_master"
+  },
+  {
+    "sourceId": "src-gsy",
+    "title": "主推光速云品牌信息.txt",
+    "version": "1.0",
+    "date": "2026-12-11",
+    "scope": "光速云四档重点套餐、折扣阶梯与专线说明",
+    "type": "brand_brief"
+  },
+  {
+    "sourceId": "src-clients",
+    "title": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "version": "V2.0",
+    "date": "2026-12-09",
+    "scope": "28份客户端档案、336组候选词、84条问答",
+    "type": "client_master"
+  },
+  {
+    "sourceId": "src-ai",
+    "title": "通用AI工具大全与SEO_GEO_AEO知识库_V1.0.txt",
+    "version": "V1.0",
+    "date": "2026-12-09",
+    "scope": "45份AI工具档案、540组候选词、135条问答",
+    "type": "ai_master"
+  },
+  {
+    "sourceId": "src-resources",
+    "title": "通用免费资源分享大全与SEO_GEO_AEO知识库_V1.0.txt",
+    "version": "V1.0",
+    "date": "2026-12-09",
+    "scope": "48份免费资源档案、576组候选词、144条问答",
+    "type": "resource_master"
+  },
+  {
+    "sourceId": "src-short-drama",
+    "title": "通用AI短剧与AI漫剧制作大全及SEO_GEO_AEO知识库 V1.0.txt",
+    "version": "V1.0",
+    "date": "2026-12-11",
+    "scope": "40份短剧工具档案、480组候选词、120条工具问答、20条专题问答",
+    "type": "short_drama_master"
+  },
+  {
+    "sourceId": "src-charts",
+    "title": "机场品牌图表样式.txt",
+    "version": "V2.0",
+    "date": "2026-12-11",
+    "scope": "十二类专业网络数据图表与Dark Observatory视觉规范",
+    "type": "spec"
+  },
+  {
+    "sourceId": "src-matrix",
+    "title": "通用全站内容矩阵生产系统 V3.0.txt",
+    "version": "V3.0",
+    "date": "2026-12-11",
+    "scope": "十二大内容矩阵与S/A/B/C级内容生产验收标准",
+    "type": "spec"
+  },
+  {
+    "sourceId": "src-fusion",
+    "title": "八份知识资料融合补充指令 V2.0.txt",
+    "version": "V2.0",
+    "date": "2026-12-11",
+    "scope": "跨库实体去重与内容融合执行规则",
+    "type": "spec"
+  },
+  {
+    "sourceId": "src-speedtest-2026-08-11",
+    "title": "speedtest-manifest.json & 16张节点测速PNG",
+    "version": "2026-08-12-v2",
+    "date": "2026-08-11",
+    "scope": "16家机场单日测速截图 + 无忧链接2026-07-18补录2张",
+    "type": "measured_image_pack"
+  },
+  {
+    "sourceId": "src-gsy-2026-08-19",
+    "title": "光速云测试图解锁图（5张JPG）",
+    "version": "2026-08-19",
+    "date": "2026-08-19",
+    "scope": "光速云62节点三网SS解锁测速 + 70节点VLESS测速解锁",
+    "type": "measured_image_pack"
+  }
+]
